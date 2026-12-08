@@ -69,4 +69,4 @@ Open `notebooks/dav-lab-viz-1.ipynb` from the repository root or from the `noteb
 
 ## India data-centre news rankings
 
-The [weekly news agent](docs/news-agent.md) uses Codex with Tavily and NewsAPI.ai MCP sources to collect state-specific developments and recalculate a news-adjusted TOPSIS ranking for the India siting project. Its GitHub Actions workflow runs each Monday after the three required API-key secrets are configured.
+The [weekly news agent](docs/news-agent.md) uses Codex with Tavily and GNews MCP sources to collect state-specific developments and recalculate a news-adjusted TOPSIS ranking for the India siting project. Its GitHub Actions workflow runs each Monday after the three required API-key secrets are configured.

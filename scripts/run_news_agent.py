@@ -1,6 +1,6 @@
 """Run the weekly India data-centre news agent manually through local Codex CLI.
 
-Requires TAVILY_API_KEY and NEWSAPI_KEY in the environment. Codex can use its
+Requires TAVILY_API_KEY and GNEWS_API_KEY in the environment. Codex can use its
 existing local login; OPENAI_API_KEY is optional if you are already logged in.
 """
 
@@ -33,12 +33,6 @@ def mcp_overrides(npx_path: str) -> list[str]:
             "env_vars": ["TAVILY_API_KEY"],
             "enabled_tools": ["tavily_search", "tavily_extract"],
         },
-        "newsapi": {
-            "command": launcher,
-            "args": [*prefix, "-y", "newsapi-mcp"],
-            "env_vars": ["NEWSAPI_KEY"],
-            "enabled_tools": ["search", "get_article_details", "get_event_details"],
-        },
     }
     overrides: list[str] = []
     for server, fields in settings.items():
@@ -47,6 +41,18 @@ def mcp_overrides(npx_path: str) -> list[str]:
             # JSON string/list values are also valid TOML for these config keys.
             encoded = json.dumps(value) if not isinstance(value, bool) else str(value).lower()
             overrides.extend(["--config", f"mcp_servers.{server}.{name}={encoded}"])
+    gnews_settings = {
+        "url": "https://mcp.gnews.io/",
+        "enabled_tools": ["search", "top_headlines"],
+        "required": True,
+        "startup_timeout_sec": 30,
+        "default_tools_approval_mode": "auto",
+    }
+    for name, value in gnews_settings.items():
+        encoded = json.dumps(value) if not isinstance(value, bool) else str(value).lower()
+        overrides.extend(["--config", f"mcp_servers.gnews.{name}={encoded}"])
+    # Codex reads the header value from the named environment variable at runtime.
+    overrides.extend(["--config", 'mcp_servers.gnews.env_http_headers={ "X-Api-Key" = "GNEWS_API_KEY" }'])
     return overrides
 
 
@@ -78,7 +84,7 @@ def main() -> None:
     if not codex_path or not npx_path:
         parser.error("Codex CLI and Node.js npx must be installed and on PATH")
     if not args.dry_run:
-        missing = [name for name in ("TAVILY_API_KEY", "NEWSAPI_KEY") if not os.environ.get(name)]
+        missing = [name for name in ("TAVILY_API_KEY", "GNEWS_API_KEY") if not os.environ.get(name)]
         if missing:
             parser.error("Missing environment variable(s): " + ", ".join(missing))
 

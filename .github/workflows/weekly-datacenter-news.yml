@@ -19,7 +19,7 @@ jobs:
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
-      NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
+      GNEWS_API_KEY: ${{ secrets.GNEWS_API_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,7 +34,7 @@ jobs:
         run: |
           test -n "$OPENAI_API_KEY"
           test -n "$TAVILY_API_KEY"
-          test -n "$NEWSAPI_KEY"
+          test -n "$GNEWS_API_KEY"
       - name: Install Codex CLI
         run: npm install --global @openai/codex
       - name: Configure read-only news MCP servers
@@ -50,13 +50,12 @@ jobs:
           startup_timeout_sec = 90
           default_tools_approval_mode = "auto"
 
-          [mcp_servers.newsapi]
-          command = "npx"
-          args = ["-y", "newsapi-mcp"]
-          env_vars = ["NEWSAPI_KEY"]
-          enabled_tools = ["search", "get_article_details", "get_event_details"]
+          [mcp_servers.gnews]
+          url = "https://mcp.gnews.io/"
+          env_http_headers = { "X-Api-Key" = "GNEWS_API_KEY" }
+          enabled_tools = ["search", "top_headlines"]
           required = true
-          startup_timeout_sec = 90
+          startup_timeout_sec = 30
           default_tools_approval_mode = "auto"
           EOF
           printf '%s' "$OPENAI_API_KEY" | codex login --with-api-key

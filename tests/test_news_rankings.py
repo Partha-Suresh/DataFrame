@@ -1,4 +1,5 @@
 import sys
+import tomllib
 import unittest
 from datetime import date
 from pathlib import Path
@@ -55,7 +56,12 @@ class NewsRankingsTests(unittest.TestCase):
         self.assertIn("--ignore-user-config", command)
         self.assertIn("--sandbox read-only", joined)
         self.assertIn("TAVILY_API_KEY", joined)
-        self.assertIn("NEWSAPI_KEY", joined)
+        self.assertIn("GNEWS_API_KEY", joined)
+        self.assertIn("https://mcp.gnews.io/", joined)
+        self.assertNotIn("NEWSAPI_KEY", joined)
+        header_override = next(value for value in command if value.startswith("mcp_servers.gnews.env_http_headers="))
+        parsed = tomllib.loads("headers = " + header_override.split("=", 1)[1])
+        self.assertEqual(parsed["headers"], {"X-Api-Key": "GNEWS_API_KEY"})
         self.assertNotIn("your_api_key_here", joined)
 
 
