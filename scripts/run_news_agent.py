@@ -36,7 +36,7 @@ def mcp_overrides(npx_path: str) -> list[str]:
     }
     overrides: list[str] = []
     for server, fields in settings.items():
-        fields.update(required=True, startup_timeout_sec=90, default_tools_approval_mode="auto")
+        fields.update(required=True, startup_timeout_sec=90, default_tools_approval_mode="approve")
         for name, value in fields.items():
             # JSON string/list values are also valid TOML for these config keys.
             encoded = json.dumps(value) if not isinstance(value, bool) else str(value).lower()
@@ -46,7 +46,7 @@ def mcp_overrides(npx_path: str) -> list[str]:
         "enabled_tools": ["search", "top_headlines"],
         "required": True,
         "startup_timeout_sec": 30,
-        "default_tools_approval_mode": "auto",
+        "default_tools_approval_mode": "approve",
     }
     for name, value in gnews_settings.items():
         encoded = json.dumps(value) if not isinstance(value, bool) else str(value).lower()
@@ -64,6 +64,7 @@ def build_command(codex_path: str, npx_path: str, output_path: Path) -> list[str
         "--ignore-user-config",
         "--ephemeral",
         "--sandbox", "read-only",
+        "--config", 'approval_policy="never"',
         "--output-schema", str(SCHEMA),
         "--output-last-message", str(output_path),
         "-C", str(ROOT),

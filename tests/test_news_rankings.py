@@ -55,6 +55,8 @@ class NewsRankingsTests(unittest.TestCase):
         joined = " ".join(command)
         self.assertIn("--ignore-user-config", command)
         self.assertIn("--sandbox read-only", joined)
+        self.assertIn('approval_policy="never"', command)
+        self.assertEqual(joined.count('default_tools_approval_mode="approve"'), 2)
         self.assertIn("TAVILY_API_KEY", joined)
         self.assertIn("GNEWS_API_KEY", joined)
         self.assertIn("https://mcp.gnews.io/", joined)

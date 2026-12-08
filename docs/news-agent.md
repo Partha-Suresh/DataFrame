@@ -18,7 +18,7 @@ python scripts/run_news_agent.py --dry-run
 python scripts/run_news_agent.py
 ```
 
-The dry run checks command construction without fetching news or writing ranking outputs. A real run writes the same three `data/news/` files as the weekly workflow. It does not commit or push them; review the briefing and source links first. The first run may need time to download the Tavily MCP package through `npx`.
+The dry run checks command construction without fetching news or writing ranking outputs. A real run writes the same three `data/news/` files as the weekly workflow. It does not commit or push them; review the briefing and source links first. The first run may need time to download the Tavily MCP package through `npx`. Both Codex invocations use a read-only sandbox and `approval_policy="never"` for unattended execution. Only the allowlisted Tavily and GNews search/read tools are exposed, with their MCP approval mode set to `approve`; this does not change your personal Codex approval settings. Invalid or missing provider keys cause a run failure rather than an interactive approval request.
 
 ## What a run does
 

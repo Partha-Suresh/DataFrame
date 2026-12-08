@@ -48,7 +48,7 @@ jobs:
           enabled_tools = ["tavily_search", "tavily_extract"]
           required = true
           startup_timeout_sec = 90
-          default_tools_approval_mode = "auto"
+          default_tools_approval_mode = "approve"
 
           [mcp_servers.gnews]
           url = "https://mcp.gnews.io/"
@@ -56,13 +56,13 @@ jobs:
           enabled_tools = ["search", "top_headlines"]
           required = true
           startup_timeout_sec = 30
-          default_tools_approval_mode = "auto"
+          default_tools_approval_mode = "approve"
           EOF
           printf '%s' "$OPENAI_API_KEY" | codex login --with-api-key
       - name: Collect weekly developments with Codex
         run: |
           python scripts/news_rankings.py prompt --output "$RUNNER_TEMP/news-prompt.md"
-          codex exec --strict-config --ephemeral --sandbox read-only --output-schema .github/news-event.schema.json \
+          codex exec --strict-config --ephemeral --sandbox read-only -c 'approval_policy="never"' --output-schema .github/news-event.schema.json \
             --output-last-message "$RUNNER_TEMP/news-events.json" \
             -C "$GITHUB_WORKSPACE" - < "$RUNNER_TEMP/news-prompt.md"
           python scripts/news_rankings.py update --input "$RUNNER_TEMP/news-events.json"
