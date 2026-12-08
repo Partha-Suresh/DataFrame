@@ -62,7 +62,7 @@ jobs:
       - name: Collect weekly developments with Codex
         run: |
           python scripts/news_rankings.py prompt --output "$RUNNER_TEMP/news-prompt.md"
-          codex exec --strict-config --ephemeral --sandbox read-only -c 'approval_policy="never"' --output-schema .github/news-event.schema.json \
+          codex exec --strict-config --ephemeral --sandbox read-only -c 'approval_policy="never"' -c 'features.shell_tool=false' --output-schema .github/news-event.schema.json \
             --output-last-message "$RUNNER_TEMP/news-events.json" \
             -C "$GITHUB_WORKSPACE" - < "$RUNNER_TEMP/news-prompt.md"
           python scripts/news_rankings.py update --input "$RUNNER_TEMP/news-events.json"

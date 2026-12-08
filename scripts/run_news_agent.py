@@ -65,6 +65,7 @@ def build_command(codex_path: str, npx_path: str, output_path: Path) -> list[str
         "--ephemeral",
         "--sandbox", "read-only",
         "--config", 'approval_policy="never"',
+        "--config", "features.shell_tool=false",
         "--output-schema", str(SCHEMA),
         "--output-last-message", str(output_path),
         "-C", str(ROOT),
