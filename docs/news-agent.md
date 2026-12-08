@@ -7,6 +7,19 @@ The GitHub Actions workflow `.github/workflows/weekly-datacenter-news.yml` runs 
 
 The workflow requires three GitHub Actions repository secrets: `OPENAI_API_KEY`, `TAVILY_API_KEY`, and `NEWSAPI_KEY`. Its NewsAPI.ai connection uses the provider's local stdio MCP server and `NEWSAPI_KEY`, so no interactive OAuth login is needed. The workflow checks that all three are present and fails before updating outputs if any is missing.
 
+## Run manually on your computer
+
+Use `scripts/run_news_agent.py`. It launches your installed Codex CLI as a subprocess, configures only the two news MCP servers for that invocation, passes a read-only prompt, then runs the same validation and ranking processor as GitHub Actions. It does not edit your personal Codex MCP configuration. It uses your existing local Codex login, so `OPENAI_API_KEY` is optional locally.
+
+Prerequisites: Codex CLI, Node.js/npm (`npx`), and Python 3.11+ on `PATH`; an authenticated Codex CLI session (`codex login` if needed); and `TAVILY_API_KEY` plus `NEWSAPI_KEY` in the current process environment. Keep API keys out of the repository. On Windows PowerShell, after setting the two environment variables, run:
+
+```powershell
+python scripts/run_news_agent.py --dry-run
+python scripts/run_news_agent.py
+```
+
+The dry run checks command construction without fetching news or writing ranking outputs. A real run writes the same three `data/news/` files as the weekly workflow. It does not commit or push them; review the briefing and source links first. The first run may need time to download the two MCP packages through `npx`.
+
 ## What a run does
 
 1. Codex searches the preceding 10 days with both MCP servers, extracts state-specific developments, maps any city/town to one canonical State/UT, groups duplicate reporting, and writes schema-constrained JSON. It labels each development positive, neutral, or negative for data-centre siting. Project status and evidence take precedence over headline tone.

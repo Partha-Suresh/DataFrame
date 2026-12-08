@@ -5,6 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import news_rankings as news
+import run_news_agent as local_runner
 
 
 class NewsRankingsTests(unittest.TestCase):
@@ -47,6 +48,15 @@ class NewsRankingsTests(unittest.TestCase):
         self.assertTrue(all(row["news_momentum"] == 0.5 for row in rankings))
         self.assertTrue(all(row["baseline_balanced_rank"] == row["updated_balanced_rank"] for row in rankings))
         self.assertTrue(all(row["baseline_balanced_score"] == row["updated_balanced_score"] for row in rankings))
+
+    def test_local_runner_passes_mcp_keys_by_environment_name(self):
+        command = local_runner.build_command("codex", "npx", Path("events.json"))
+        joined = " ".join(command)
+        self.assertIn("--ignore-user-config", command)
+        self.assertIn("--sandbox read-only", joined)
+        self.assertIn("TAVILY_API_KEY", joined)
+        self.assertIn("NEWSAPI_KEY", joined)
+        self.assertNotIn("your_api_key_here", joined)
 
 
 if __name__ == "__main__":
