@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["retrieval_status", "events"],
+  "properties": {
+    "retrieval_status": {"type": "string", "enum": ["complete", "failed"]},
+    "events": {
+      "type": "array",
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["state_name", "city", "project_name", "event_type", "stage", "impact", "confidence", "published_at", "title", "summary", "source_urls"],
+        "properties": {
+          "state_name": {"type": "string"},
+          "city": {"type": "string"},
+          "project_name": {"type": "string"},
+          "event_type": {"type": "string", "enum": ["investment", "facility", "policy", "power", "water", "connectivity", "land", "other"]},
+          "stage": {"type": "string", "enum": ["proposed", "approved", "under_construction", "operational", "policy_enacted", "delayed", "cancelled", "other"]},
+          "impact": {"type": "integer", "enum": [-1, 0, 1]},
+          "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+          "published_at": {"type": "string"},
+          "title": {"type": "string"},
+          "summary": {"type": "string"},
+          "source_urls": {"type": "array", "minItems": 1, "maxItems": 8, "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

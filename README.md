@@ -66,3 +66,7 @@ npm run build
 ## Notebooks
 
 Open `notebooks/dav-lab-viz-1.ipynb` from the repository root or from the `notebooks/` folder. It reads small tracked datasets from `data/` and the large local-only CU-BEMS file from `Final datasets/`.
+
+## India data-centre news rankings
+
+The [weekly news agent](docs/news-agent.md) uses Codex with Tavily and NewsAPI.ai MCP sources to collect state-specific developments and recalculate a news-adjusted TOPSIS ranking for the India siting project. Its GitHub Actions workflow runs each Monday after the three required API-key secrets are configured.

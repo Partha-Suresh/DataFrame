@@ -1,0 +1,88 @@
+name: Weekly India data-centre news
+
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-datacenter-news
+  cancel-in-progress: false
+
+jobs:
+  update-news-rankings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+      NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check credentials
+        run: |
+          test -n "$OPENAI_API_KEY"
+          test -n "$TAVILY_API_KEY"
+          test -n "$NEWSAPI_KEY"
+      - name: Install Codex CLI
+        run: npm install --global @openai/codex
+      - name: Configure read-only news MCP servers
+        run: |
+          mkdir -p ~/.codex
+          cat > ~/.codex/config.toml <<'EOF'
+          [mcp_servers.tavily]
+          command = "npx"
+          args = ["-y", "tavily-mcp"]
+          env_vars = ["TAVILY_API_KEY"]
+          enabled_tools = ["tavily_search", "tavily_extract"]
+          required = true
+          startup_timeout_sec = 90
+          default_tools_approval_mode = "auto"
+
+          [mcp_servers.newsapi]
+          command = "npx"
+          args = ["-y", "newsapi-mcp"]
+          env_vars = ["NEWSAPI_KEY"]
+          enabled_tools = ["search", "get_article_details", "get_event_details"]
+          required = true
+          startup_timeout_sec = 90
+          default_tools_approval_mode = "auto"
+          EOF
+          printf '%s' "$OPENAI_API_KEY" | codex login --with-api-key
+      - name: Collect weekly developments with Codex
+        run: |
+          python scripts/news_rankings.py prompt --output "$RUNNER_TEMP/news-prompt.md"
+          codex exec --strict-config --ephemeral --sandbox read-only --output-schema .github/news-event.schema.json \
+            --output-last-message "$RUNNER_TEMP/news-events.json" \
+            -C "$GITHUB_WORKSPACE" - < "$RUNNER_TEMP/news-prompt.md"
+          python scripts/news_rankings.py update --input "$RUNNER_TEMP/news-events.json"
+      - name: Publish event history and rankings
+        run: |
+          git add data/news/events.json data/news/state_news_rankings.csv data/news/weekly_briefing.md
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update India data-centre news rankings"
+            git push
+          fi
+      - name: Upload weekly results
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: india-datacenter-news
+          path: |
+            data/news/events.json
+            data/news/state_news_rankings.csv
+            data/news/weekly_briefing.md
+          if-no-files-found: ignore
