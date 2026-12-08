@@ -1,0 +1,308 @@
+{
+  "as_of": "2026-12-08",
+  "events": [
+    {
+      "state_id": "IN-TG",
+      "state_name": "Telangana",
+      "city": "",
+      "project_name": "Sustainable and Green Data Centres Policy 2027–2031",
+      "event_type": "policy",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.86,
+      "published_at": "2026-12-07",
+      "title": "Telangana unveils draft green data centre policy",
+      "summary": "The state proposed ten years of tariff reimbursements for eligible projects sourcing at least 51% of their electricity from round-the-clock renewables. The draft targets 30-day land and power assessments in designated clusters.",
+      "source_urls": [
+        "https://timesofindia.indiatimes.com/city/hyderabad/telangana-drafts-data-centre-policy-with-green-power-mandate-faster-clearances/articleshow/136540115.cms",
+        "https://www.newindianexpress.com/states/telangana/2026/Dec/08/telangana-launches-green-data-centres-policy",
+        "https://www.thehindu.com/news/national/telangana/telangana-unveils-green-data-centre-policy-with-incentives-ranging-from-050-paise-to-1-per-unit/article71786789.ece"
+      ],
+      "event_id": "be7e297e36a8018f0258"
+    },
+    {
+      "state_id": "IN-TG",
+      "state_name": "Telangana",
+      "city": "Shadnagar",
+      "project_name": "AdaniConneX Telangana expansion",
+      "event_type": "investment",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.82,
+      "published_at": "2026-12-07",
+      "title": "Adani outlines ₹1 lakh crore Telangana data centre expansion",
+      "summary": "Adani outlined a five-year investment plan through AdaniConneX targeting about 1.5 GW statewide. The planned 406 MW Shadnagar campus is part of the programme.",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/news/company/corporate-trends/adani-group-to-invest-rs-1-lakh-crore-in-telangana-in-data-centre-biz/articleshow/136520891.cms",
+        "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-begins-with-investment-proposals-worth-135-lakh-crore/article71786585.ece"
+      ],
+      "event_id": "abb638a4f45cca656d41"
+    },
+    {
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "city": "",
+      "project_name": "Cortex Datacenters Mumbai Metropolitan Region and Pune campuses",
+      "event_type": "investment",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.83,
+      "published_at": "2026-12-07",
+      "title": "Cortex discloses Maharashtra plans for more than 510 MW",
+      "summary": "Cortex disclosed an MoU signed October 1 covering more than ₹60,000 crore of proposed investment across the Mumbai Metropolitan Region and Pune. It targets September 2028 for the first phase to enter service.",
+      "source_urls": [
+        "https://www.analyticsinsight.net/amp/story/press-release/cortex-datacenters-signs-mou-with-government-of-maharashtra-for-rs-60000-crore-proposed-investment-in-ai-data-centre-infrastructure",
+        "https://www.moneycontrol.com/news/business/information-technology/cortex-datacenters-signs-mou-with-maharashtra-government-for-rs-60-000-crore-ai-data-centre-investment-14098239.html"
+      ],
+      "event_id": "a251e8258e3404954fcc"
+    },
+    {
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "city": "Chennai",
+      "project_name": "Techno Digital Chennai expansion",
+      "event_type": "facility",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.77,
+      "published_at": "2026-12-06",
+      "title": "Techno Digital considers a 30 MW Chennai expansion",
+      "summary": "The operator said it could add about 30 MW within eight to nine months, subject to demand. Its Chennai site already had 5.6 MW of commissioned IT load.",
+      "source_urls": [
+        "https://www.projectstoday.ai/our-news/techno-digital-plans-rs-250300-crore-multi-city-data-centre-expansion",
+        "https://www.thehindubusinessline.com/info-tech/techno-digital-to-invest-around-300-crore-for-capacity-expansion-in-next-6-months-mulls-30-mw-of-capacity-addition-in-chennai/article71783481.ece"
+      ],
+      "event_id": "fb44f25cfcf128750a48"
+    },
+    {
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "city": "Noida",
+      "project_name": "Techno Digital Noida data centre",
+      "event_type": "facility",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.76,
+      "published_at": "2026-12-06",
+      "title": "Techno Digital targets April 2027 for first 5 MW in Noida",
+      "summary": "The operator expects to commission the first 5 MW of its planned 10 MW Noida facility by April 2027, with further capacity to follow.",
+      "source_urls": [
+        "https://www.thehindubusinessline.com/info-tech/techno-digital-to-invest-around-300-crore-for-capacity-expansion-in-next-6-months-mulls-30-mw-of-capacity-addition-in-chennai/article71783481.ece"
+      ],
+      "event_id": "f9431a82064dc1b8d5b0"
+    },
+    {
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "city": "Kurnool",
+      "project_name": "Techno Digital Kurnool data centre",
+      "event_type": "facility",
+      "stage": "under_construction",
+      "impact": 1,
+      "confidence": 0.85,
+      "published_at": "2026-12-06",
+      "title": "Techno Digital reports early construction of 2 MW Kurnool facility",
+      "summary": "The operator reported that its 2 MW Kurnool data centre was in early construction.",
+      "source_urls": [
+        "https://www.thehindubusinessline.com/info-tech/techno-digital-to-invest-around-300-crore-for-capacity-expansion-in-next-6-months-mulls-30-mw-of-capacity-addition-in-chennai/article71783481.ece"
+      ],
+      "event_id": "d6b92d2ed37434d2cd64"
+    },
+    {
+      "state_id": "IN-WB",
+      "state_name": "West Bengal",
+      "city": "Kolkata",
+      "project_name": "Techno Digital Kolkata data centre",
+      "event_type": "facility",
+      "stage": "under_construction",
+      "impact": 1,
+      "confidence": 0.85,
+      "published_at": "2026-12-06",
+      "title": "Techno Digital reports early construction of 2.5 MW Kolkata facility",
+      "summary": "The operator reported that its 2.5 MW Kolkata data centre was in early construction.",
+      "source_urls": [
+        "https://www.thehindubusinessline.com/info-tech/techno-digital-to-invest-around-300-crore-for-capacity-expansion-in-next-6-months-mulls-30-mw-of-capacity-addition-in-chennai/article71783481.ece"
+      ],
+      "event_id": "6ea3add2fdc16cbba184"
+    },
+    {
+      "state_id": "IN-TG",
+      "state_name": "Telangana",
+      "city": "Hyderabad",
+      "project_name": "Techno Digital Hyderabad edge data centre",
+      "event_type": "facility",
+      "stage": "under_construction",
+      "impact": 1,
+      "confidence": 0.85,
+      "published_at": "2026-12-06",
+      "title": "Techno Digital reports construction of 500 kW Hyderabad edge facility",
+      "summary": "The operator reported that a 500 kW edge data centre was under construction in Hyderabad.",
+      "source_urls": [
+        "https://www.thehindubusinessline.com/info-tech/techno-digital-to-invest-around-300-crore-for-capacity-expansion-in-next-6-months-mulls-30-mw-of-capacity-addition-in-chennai/article71783481.ece"
+      ],
+      "event_id": "5f711220bc736be0f918"
+    },
+    {
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "city": "Navi Mumbai",
+      "project_name": "Sify Infinit Spaces Rabale site acquisition",
+      "event_type": "land",
+      "stage": "other",
+      "impact": 1,
+      "confidence": 0.89,
+      "published_at": "2026-12-02",
+      "title": "Sify acquires industrial property in Rabale",
+      "summary": "Sify Infinit Spaces acquired leasehold rights to about 7,400 square metres and an existing building in Rabale for ₹110 crore. The transaction was registered November 26 and qualified for a stamp-duty exemption tied to setting up a data centre.",
+      "source_urls": [
+        "https://www.aurumproptech.in/pulse/media/anita-dongre-firm-sells-rabale-hq-to-sify-for-rs-110-crore",
+        "https://www.hindustantimes.com/cities/mumbai-news/designer-anita-dongre-firm-sells-rabale-hq-to-data-centre-operator-for-110-cr-101796149179420.html"
+      ],
+      "event_id": "4a3812102eca8e1acf50"
+    },
+    {
+      "state_id": "IN-KA",
+      "state_name": "Karnataka",
+      "city": "Tumakuru",
+      "project_name": "iPC Tumkur Integrated Hyperscale Campus",
+      "event_type": "investment",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.83,
+      "published_at": "2026-12-02",
+      "title": "iPC discloses 2,250 MW hyperscale campus plan for Tumakuru district",
+      "summary": "iPC disclosed a November 17 MoU with Karnataka covering a proposed ₹84,014 crore integrated campus in the Vasanthanarasapura Industrial Area. The three-phase plan targets 2,250 MW of data centre capacity, including 400 MW in phase one.",
+      "source_urls": [
+        "https://datacenters.economictimes.indiatimes.com/news/investments-deals/ipc-to-invest-84014-crore-for-ai-hyperscale-data-center-in-tumkur/136326984",
+        "https://theprint.in/india/ipc-signs-mou-with-karnataka-for-rs-91000-crore-investment-in-data-centres-green-hydrogen/3115643/"
+      ],
+      "event_id": "41c57f72411670e5e933"
+    },
+    {
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "city": "Visakhapatnam",
+      "project_name": "Google Visakhapatnam AI hardware and logistics facilities",
+      "event_type": "other",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.83,
+      "published_at": "2026-12-01",
+      "title": "Google plans local AI hardware integration and logistics for Vizag hub",
+      "summary": "Google announced a rack-scale AI hardware integration facility near its Visakhapatnam AI hub and a logistics hub with EcoBox to store and distribute equipment.",
+      "source_urls": [
+        "https://www.deccanherald.com/technology/artificial-intelligence/google-vizag-ai-hub-battery-storage-hardware-facility-and-grid-upgrades-planned-4237893",
+        "https://www.thehindu.com/news/national/andhra-pradesh/google-to-assemble-the-hardware-behind-its-ai-in-visakhapatnam-train-andhra-teachers-on-gemini/article71768012.ece"
+      ],
+      "event_id": "c370eb5c1868c03cebf8"
+    },
+    {
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "city": "Visakhapatnam",
+      "project_name": "Google Visakhapatnam AI hub power support",
+      "event_type": "power",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.85,
+      "published_at": "2026-12-01",
+      "title": "Google announces battery storage funding in Andhra Pradesh",
+      "summary": "Google announced a three-year energy programme that includes funding battery storage with the regional electricity distributor and a Visakhapatnam energy centre. The programme adds grid support alongside Google's existing commitment to fund dedicated transmission for its AI hub.",
+      "source_urls": [
+        "https://timesofindia.indiatimes.com/city/vijayawada/google-expands-andhra-pradesh-footprint-beyond-vizag-ai-hub/articleshow/136342283.cms",
+        "https://www.deccanherald.com/technology/artificial-intelligence/google-vizag-ai-hub-battery-storage-hardware-facility-and-grid-upgrades-planned-4237893"
+      ],
+      "event_id": "6de4cd48abb21f78b174"
+    },
+    {
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "city": "Dholera",
+      "project_name": "Adani–Microsoft Dholera AI data centre",
+      "event_type": "facility",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.73,
+      "published_at": "2026-12-01",
+      "title": "Adani names Dholera for planned Microsoft AI infrastructure project",
+      "summary": "Gautam Adani disclosed plans for an AI infrastructure project with Microsoft at Dholera. Capacity, investment and construction dates were undisclosed.",
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india",
+        "https://www.thehindubusinessline.com/companies/adani-microsoft-plan-ai-data-centre-project-at-dholera/article71764280.ece"
+      ],
+      "event_id": "166f50204f3fd97699e3"
+    },
+    {
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "city": "",
+      "project_name": "MIDC recycled-water supply for data centres",
+      "event_type": "water",
+      "stage": "proposed",
+      "impact": 0,
+      "confidence": 0.83,
+      "published_at": "2026-11-30",
+      "title": "Maharashtra plans recycled cooling water as it rules out potable supply",
+      "summary": "MIDC was tasked with planning a treatment plant targeting 300–350 million litres per day in its first phase. The plant site remained unselected, and state officials said potable water would be reserved for drinking.",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/news/new-updates/mumbais-sewage-could-power-maharashtras-data-centre-boom-govt-plans-to-treat-350-million-litres-wastewater-every-day-and-divert-it-to-facilities-instead-of-using-drinking-water/articleshow/136288916.cms",
+        "https://timesofindia.indiatimes.com/city/mumbai/maharashtra-plans-mega-sewage-treatment-plant-to-supply-water-to-data-centres-midc-targets-300-350-mld-in-first-phase-says-no-drinking-water-will-be-used-for-cooling-operations/articleshow/136281484.cms"
+      ],
+      "event_id": "bdd4ee539a292212dd23"
+    },
+    {
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "city": "Nagpur",
+      "project_name": "Maharashtra Disaster Recovery Data Centre",
+      "event_type": "facility",
+      "stage": "operational",
+      "impact": 1,
+      "confidence": 0.96,
+      "published_at": "2026-11-30",
+      "title": "Maharashtra inaugurates Nagpur disaster recovery data centre",
+      "summary": "The chief minister opened the state government backup facility at Gaddigodam Metro station on November 30. The project was completed a month ahead of schedule.",
+      "source_urls": [
+        "https://timesofindia.indiatimes.com/city/nagpur/fadnavis-opens-disaster-recovery-data-centre-at-gaddigodam-metro-station/articleshow/136307020.cms",
+        "https://www.lokmattimes.com/national/maha-rs-23591-crore-new-nagpur-dpr-approved-disaster-recovery-data-centre-inaugurated-a001-w02/"
+      ],
+      "event_id": "71786e28c3621f288a37"
+    },
+    {
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "city": "Chennai",
+      "project_name": "Iron Mountain CHN-2",
+      "event_type": "facility",
+      "stage": "under_construction",
+      "impact": 1,
+      "confidence": 0.93,
+      "published_at": "2026-11-30",
+      "title": "Iron Mountain breaks ground on second Chennai data centre",
+      "summary": "Iron Mountain broke ground on CHN-2 at its Ambattur campus. At the groundbreaking, its India data centre chief put CHN-2 at 24.8 MW and total planned campus capacity at 48 MW.",
+      "source_urls": [
+        "https://indianinfrastructure.com/news/iron-mountain-breaks-ground-for-second-data-centre-at-its-chennai-campus-12855562",
+        "https://w.media/iron-mountain-breaks-ground-on-chn2-at-chennai-data-center-campus",
+        "https://www.datacenterdynamics.com/en/news/iron-mountain-breaks-ground-on-second-data-center-at-chennai-campus-india"
+      ],
+      "event_id": "5db09a9f2264f35c9c5a"
+    },
+    {
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "city": "Navi Mumbai",
+      "project_name": "Koparkhairane recycled-water plant for CtrlS Mahape",
+      "event_type": "water",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.82,
+      "published_at": "2026-11-28",
+      "title": "Navi Mumbai proposes dedicated recycled-water supply for CtrlS",
+      "summary": "The municipal corporation proposed a 30-million-litre-per-day treatment plant at Koparkhairane and a pipeline to the CtrlS facility in Mahape. Under the proposal, CtrlS would fund the plant and pipeline.",
+      "source_urls": [
+        "https://www.freepressjournal.in/mumbai/navi-mumbai-nmmc-proposes-30-mld-recycled-water-plant-for-ctrls-data-centre-eyes-2409-crore-annual-revenue"
+      ],
+      "event_id": "3b0acccfa2916f2d92f0"
+    }
+  ]
+}

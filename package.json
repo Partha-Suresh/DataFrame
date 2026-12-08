@@ -1,9 +1,11 @@
 {
   "name": "dav-lab-data-center-visualization",
   "private": true,
+  "type": "module",
   "version": "1.0.0",
   "scripts": {
     "dev": "vite",
+    "dashboard": "python scripts/dashboard_server.py",
     "build": "tsc && vite build",
     "preview": "vite preview"
   },

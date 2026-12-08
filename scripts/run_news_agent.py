@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -19,6 +20,22 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = ROOT / ".github" / "news-event.schema.json"
 PROCESSOR = ROOT / "scripts" / "news_rankings.py"
+
+
+def load_local_keys() -> None:
+    """Read only the three expected keys from an optional, untracked .env file."""
+    path = ROOT / ".env"
+    if not path.is_file():
+        return
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
+        match = re.match(r"^\s*(?:export\s+)?(TAVILY_API_KEY|GNEWS_API_KEY|OPENAI_API_KEY)\s*=\s*(.*?)\s*$", line)
+        if not match:
+            continue
+        name, value = match.groups()
+        if len(value) >= 2 and value[0] in "\"'" and value[-1] == value[0]:
+            value = value[1:-1]
+        if value:
+            os.environ.setdefault(name, value)
 
 
 def mcp_overrides(npx_path: str) -> list[str]:
@@ -80,6 +97,8 @@ def main() -> None:
     parser.add_argument("--codex", help="Path to the Codex CLI executable")
     parser.add_argument("--npx", help="Path to npx or npx.cmd")
     args = parser.parse_args()
+
+    load_local_keys()
 
     codex_path = args.codex or shutil.which("codex")
     npx_path = args.npx or shutil.which("npx")

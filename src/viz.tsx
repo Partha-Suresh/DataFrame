@@ -1,10 +1,11 @@
 import * as React from 'react';
-import csvText from '../data/global-data-center-dataset.csv?raw';
-import waterBodiesCsvText from '../data/area-wise-waterbodies-count-of-india.csv?raw';
+import csvText from '../data/Unrequired data/global-data-center-dataset.csv?raw';
+import waterBodiesCsvText from '../data/area-wise-waterbodies-india-statewise.csv?raw';
 import groundWaterCsvText from '../data/state-ground-water-level-information.csv?raw';
 import cubemsSummaryCsvText from '../data/cubems-smart-building-energy-and-iaq-summary.csv?raw';
+import NewsRankingDashboard from './news-dashboard';
 
-type PageId = 'home' | 'data-centers' | 'waterbodies' | 'groundwater' | 'cubems';
+type PageId = 'home' | 'data-centers' | 'waterbodies' | 'groundwater' | 'cubems' | 'india-rankings';
 
 type DataCenterMetric =
   | 'total_data_centers'
@@ -138,6 +139,7 @@ const palette = ['#F3F0E8', '#D9FF62', '#A7F3D0', '#67E8F9', '#F9A8D4', '#FDBA74
 
 const navItems: { id: PageId; label: string; description: string }[] = [
   { id: 'home', label: 'Home', description: 'Project index' },
+  { id: 'india-rankings', label: 'India rankings', description: 'Original and news TOPSIS' },
   { id: 'data-centers', label: 'Global data centers', description: 'Already-made dashboard' },
   { id: 'waterbodies', label: 'Waterbodies', description: 'India area-wise count' },
   { id: 'groundwater', label: 'Ground water', description: 'State-level station ranges' },
@@ -1082,6 +1084,12 @@ function HomePage({ onNavigate }: { onNavigate: (page: PageId) => void }) {
 
   const siteCards = [
     {
+      id: 'india-rankings' as PageId,
+      title: 'India data centre rankings',
+      copy: 'Compare original TOPSIS scores with a news integrated ranking and inspect the evidence behind changes.',
+      stat: '26 feasible states'
+    },
+    {
       id: 'data-centers' as PageId,
       title: 'Global data center dashboard',
       copy: 'Explore infrastructure scale, power, connectivity, sustainability, and growth across countries.',
@@ -1117,7 +1125,7 @@ function HomePage({ onNavigate }: { onNavigate: (page: PageId) => void }) {
               Environmental and infrastructure analysis hub.
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-7 text-stone-400">
-              Open the existing dashboard or jump into the new analysis pages for Indian waterbodies, state ground water levels, and smart-building energy data.
+              Explore Indian data centre siting rankings, global infrastructure, waterbodies, ground water, and smart-building energy data.
             </p>
           </div>
         </div>
@@ -1483,6 +1491,10 @@ export default function App() {
     return () => window.removeEventListener('hashchange', handleHashChange);
   }, []);
 
+  React.useEffect(() => {
+    document.title = page === 'india-rankings' ? 'India Data Centre Rankings | DAV Lab' : 'DAV Lab | Data Analytics Dashboards';
+  }, [page]);
+
   function navigate(nextPage: PageId) {
     setPage(nextPage);
   }
@@ -1491,6 +1503,7 @@ export default function App() {
     <>
       <TopNav page={page} onNavigate={navigate} />
       {page === 'home' && <HomePage onNavigate={navigate} />}
+      {page === 'india-rankings' && <NewsRankingDashboard />}
       {page === 'data-centers' && <DataCenterDashboard />}
       {page === 'waterbodies' && <WaterBodiesDashboard />}
       {page === 'groundwater' && <GroundWaterDashboard />}
