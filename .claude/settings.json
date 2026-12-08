@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -)",
+      "Bash(pip install *)",
+      "Bash(mkdir -p /tmp/x)",
+      "Bash(rm -rf __TRACKED_VAR__/un)",
+      "Bash(python -c ' *)",
+      "Bash(python - __TRACKED_VAR__/un/ppt/slides/slide10.xml)",
+      "Bash(python __TRACKED_VAR__/scripts/add_slide.py --help)"
+    ]
+  }
+}
