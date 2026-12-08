@@ -27,6 +27,15 @@ class NewsRankingsTests(unittest.TestCase):
         self.assertRaises(ValueError, news.validate_event, {**self.raw, "state_name": "Unknown"}, states, self.as_of)
         self.assertRaises(ValueError, news.validate_event, {**self.raw, "source_urls": []}, states, self.as_of)
 
+    def test_publication_timestamps_use_utc_calendar_date(self):
+        states = news.canonical_states()
+        event = news.validate_event({**self.raw, "published_at": "2026-12-07T16:48:02Z"}, states, self.as_of)
+        self.assertEqual(event["published_at"], "2026-12-07")
+        offset_event = news.validate_event({**self.raw, "published_at": "2026-12-08T01:30:00+05:30"}, states, self.as_of)
+        self.assertEqual(offset_event["published_at"], "2026-12-07")
+        self.assertRaises(ValueError, news.validate_event,
+                          {**self.raw, "published_at": "2026-12-07T16:48:02"}, states, self.as_of)
+
     def test_duplicate_reports_merge_and_news_direction_changes_score(self):
         states = news.canonical_states()
         first = news.validate_event(self.raw, states, self.as_of)

@@ -53,12 +53,23 @@ def event_id(event: dict) -> str:
     return hashlib.sha256(key.encode("utf-8")).hexdigest()[:20]
 
 
+def publication_date(value: str) -> date:
+    """Accept a UTC date or an ISO timestamp and store its UTC calendar date."""
+    try:
+        return date.fromisoformat(value)
+    except ValueError:
+        published_at = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if published_at.tzinfo is None:
+            raise ValueError(f"Publication timestamp needs a timezone: {value!r}")
+        return published_at.astimezone(timezone.utc).date()
+
+
 def validate_event(raw: dict, states: dict, as_of: date) -> dict:
     state_key = str(raw["state_name"]).strip().casefold()
     if state_key not in states:
         raise ValueError(f"Unknown State/UT: {raw['state_name']!r}")
     state_id, state_name = states[state_key]
-    published = date.fromisoformat(raw["published_at"])
+    published = publication_date(raw["published_at"])
     if not as_of - timedelta(days=LOOKBACK_DAYS) <= published <= as_of:
         raise ValueError(f"Publication date outside {LOOKBACK_DAYS}-day window: {published}")
     if raw["impact"] not in (-1, 0, 1) or type(raw["impact"]) is not int:

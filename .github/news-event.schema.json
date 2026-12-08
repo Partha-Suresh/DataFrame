@@ -20,7 +20,7 @@
           "stage": {"type": "string", "enum": ["proposed", "approved", "under_construction", "operational", "policy_enacted", "delayed", "cancelled", "other"]},
           "impact": {"type": "integer", "enum": [-1, 0, 1]},
           "confidence": {"type": "number", "minimum": 0, "maximum": 1},
-          "published_at": {"type": "string"},
+          "published_at": {"type": "string", "description": "UTC publication date in YYYY-MM-DD format"},
           "title": {"type": "string"},
           "summary": {"type": "string"},
           "source_urls": {"type": "array", "minItems": 1, "maxItems": 8, "items": {"type": "string"}}
