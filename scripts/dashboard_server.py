@@ -91,8 +91,10 @@ class Handler(BaseHTTPRequestHandler):
             self.send_json(404, {"error": "Not found"})
             return
         origin = self.headers.get("Origin")
-        host = self.headers.get("Host")
-        if not origin or not host or urlsplit(origin).netloc != host or urlsplit(origin).scheme != "http":
+        origin_url = urlsplit(origin) if origin else None
+        allowed_origins = {"127.0.0.1:5173", "localhost:5173"}
+        if (not origin_url or origin_url.scheme != "http" or
+                origin_url.netloc.casefold() not in allowed_origins):
             self.send_json(403, {"error": "The update must be started from the local dashboard"})
             return
         with LOCK:

@@ -49,7 +49,7 @@ class DashboardServerTests(unittest.TestCase):
         error.exception.close()
 
         local = urllib.request.Request(self.base + "/api/news/update", data=b"", method="POST",
-                                       headers={"Origin": self.base})
+                                       headers={"Origin": "http://127.0.0.1:5173"})
         with urllib.request.urlopen(local) as response:
             self.assertEqual(response.status, 202)
         self.assertTrue(self.updated.wait(timeout=2))

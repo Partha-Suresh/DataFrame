@@ -609,7 +609,7 @@ function TopNav({ page, onNavigate }: { page: PageId; onNavigate: (page: PageId)
     <nav className="sticky top-0 z-30 border-b border-white/10 bg-[#10100f]/95 backdrop-blur">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 py-3 lg:px-8">
         <a className="text-sm font-semibold uppercase tracking-[0.22em] text-[#F3F0E8]" href="#home" onClick={() => onNavigate('home')}>
-          DAV Lab
+          DataFrame
         </a>
         <div className="flex max-w-full gap-2 overflow-x-auto pb-1">
           {navItems.map(item => (
