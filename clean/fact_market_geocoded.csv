@@ -1,0 +1,35 @@
+market,state_id,state_name,data_center_count,latitude,longitude,coord_source,district_id
+Mumbai,IN-MH,Maharashtra,60,19.076,72.8777,city centre (approx.),IN-MH-D086
+Chennai,IN-TN,Tamil Nadu,33,13.0827,80.2707,city centre (approx.),IN-TN-D011
+Hyderabad,IN-TG,Telangana,36,17.385,78.4867,city centre (approx.),IN-TG-D156
+Navi Mumbai,IN-MH,Maharashtra,25,19.033,73.0297,city centre (approx.),IN-MH-D154
+Bangalore,IN-KA,Karnataka,31,12.9716,77.5946,city centre (approx.),IN-KA-D131
+Noida,IN-UP,Uttar Pradesh,19,28.5355,77.391,city centre (approx.),IN-UP-D380
+Pune,IN-MH,Maharashtra,17,18.5204,73.8567,city centre (approx.),IN-MH-D084
+New Delhi,IN-DL,Delhi,12,28.6139,77.209,city centre (approx.),IN-DL-D375
+Ahmedabad,IN-GJ,Gujarat,11,23.0225,72.5714,city centre (approx.),IN-GJ-D540
+Kolkata,IN-WB,West Bengal,8,22.5726,88.3639,city centre (approx.),IN-WB-D570
+Cochin,IN-KL,Kerala,7,9.9312,76.2673,city centre (approx.),IN-KL-D141
+Visakhapatnam,IN-AP,Andhra Pradesh,6,17.6868,83.2185,city centre (approx.),IN-AP-D094
+Jaipur,IN-RJ,Rajasthan,5,26.9124,75.7873,city centre (approx.),IN-RJ-D399
+Gurgaon,IN-HR,Haryana,5,28.4595,77.0266,city centre (approx.),IN-HR-D383
+Coimbatore,IN-TN,Tamil Nadu,3,11.0168,76.9558,city centre (approx.),IN-TN-D020
+Bhubaneswar,IN-OR,Odisha,3,20.2961,85.8245,city centre (approx.),IN-OR-D073
+Indore,IN-MP,Madhya Pradesh,3,22.7196,75.8577,city centre (approx.),IN-MP-D561
+Raipur,IN-CT,Chhattisgarh,2,21.2514,81.6296,city centre (approx.),IN-CT-D152
+Lucknow,IN-UP,Uttar Pradesh,2,26.8467,80.9462,city centre (approx.),IN-UP-D424
+Nashik,IN-MH,Maharashtra,2,19.9975,73.7898,city centre (approx.),IN-MH-D062
+Ludhiana,IN-PB,Punjab,2,30.901,75.8573,city centre (approx.),IN-PB-D657
+Rohtak,IN-HR,Haryana,1,28.8955,76.6066,city centre (approx.),IN-HR-D702
+Jamnagar,IN-GJ,Gujarat,1,22.4707,70.0577,city centre (approx.),IN-GJ-D246
+Panchkula,IN-HR,Haryana,1,30.6942,76.8606,city centre (approx.),IN-HR-D709
+Agartala,IN-TR,Tripura,1,23.8315,91.2868,city centre (approx.),IN-TR-D338
+Guntur,IN-AP,Andhra Pradesh,1,16.3067,80.4365,city centre (approx.),IN-AP-D106
+Mohali,IN-PB,Punjab,1,30.7046,76.7179,city centre (approx.),IN-PB-D661
+Alwar,IN-RJ,Rajasthan,1,27.553,76.6346,city centre (approx.),IN-RJ-D394
+Madurai,IN-TN,Tamil Nadu,1,9.9252,78.1198,city centre (approx.),IN-TN-D028
+Pondicherry,IN-PY,Puducherry,1,11.9416,79.8083,city centre (approx.),IN-PY-D202
+Patna,IN-BR,Bihar,1,25.5941,85.1376,city centre (approx.),IN-BR-D581
+Bhopal,IN-MP,Madhya Pradesh,1,23.2599,77.4126,city centre (approx.),IN-MP-D535
+Faridabad,IN-HR,Haryana,1,28.4089,77.3178,city centre (approx.),IN-HR-D384
+Murshidabad,IN-WB,West Bengal,1,24.1759,88.2802,city centre (approx.),IN-WB-D502

@@ -4,8 +4,9 @@ import waterBodiesCsvText from '../data/area-wise-waterbodies-india-statewise.cs
 import groundWaterCsvText from '../data/state-ground-water-level-information.csv?raw';
 import cubemsSummaryCsvText from '../data/cubems-smart-building-energy-and-iaq-summary.csv?raw';
 import NewsRankingDashboard from './news-dashboard';
+import DistrictSitingDashboard from './district-siting';
 
-type PageId = 'home' | 'data-centers' | 'waterbodies' | 'groundwater' | 'cubems' | 'india-rankings';
+type PageId = 'home' | 'data-centers' | 'waterbodies' | 'groundwater' | 'cubems' | 'india-rankings' | 'district-siting';
 
 type DataCenterMetric =
   | 'total_data_centers'
@@ -140,6 +141,7 @@ const palette = ['#F3F0E8', '#D9FF62', '#A7F3D0', '#67E8F9', '#F9A8D4', '#FDBA74
 const navItems: { id: PageId; label: string; description: string }[] = [
   { id: 'home', label: 'Home', description: 'Project index' },
   { id: 'india-rankings', label: 'India rankings', description: 'Original and news TOPSIS' },
+  { id: 'district-siting', label: 'District siting', description: 'Latitude-aware sub-state ranking' },
   { id: 'data-centers', label: 'Global data centers', description: 'Already-made dashboard' },
   { id: 'waterbodies', label: 'Waterbodies', description: 'India area-wise count' },
   { id: 'groundwater', label: 'Ground water', description: 'State-level station ranges' },
@@ -1090,6 +1092,12 @@ function HomePage({ onNavigate }: { onNavigate: (page: PageId) => void }) {
       stat: '26 feasible states'
     },
     {
+      id: 'district-siting' as PageId,
+      title: 'District siting by latitude',
+      copy: 'Map 760 districts by climate, cooling, solar geometry, grid proximity and groundwater, and compare latitude bands.',
+      stat: '760 districts'
+    },
+    {
       id: 'data-centers' as PageId,
       title: 'Global data center dashboard',
       copy: 'Explore infrastructure scale, power, connectivity, sustainability, and growth across countries.',
@@ -1478,7 +1486,8 @@ function DataCenterDashboard() {
 }
 
 function getPageFromHash(): PageId {
-  const hash = window.location.hash.replace('#', '') as PageId;
+  // '#district-siting/IN-TN' -> 'district-siting' (the suffix is a page-level filter)
+  const hash = window.location.hash.replace('#', '').split('/')[0] as PageId;
   return navItems.some(item => item.id === hash) ? hash : 'home';
 }
 
@@ -1492,7 +1501,8 @@ export default function App() {
   }, []);
 
   React.useEffect(() => {
-    document.title = page === 'india-rankings' ? 'India Data Centre Rankings | DAV Lab' : 'DAV Lab | Data Analytics Dashboards';
+    document.title = page === 'india-rankings' ? 'India Data Centre Rankings | DAV Lab'
+      : page === 'district-siting' ? 'District Siting by Latitude | DAV Lab' : 'DAV Lab | Data Analytics Dashboards';
   }, [page]);
 
   function navigate(nextPage: PageId) {
@@ -1504,6 +1514,7 @@ export default function App() {
       <TopNav page={page} onNavigate={navigate} />
       {page === 'home' && <HomePage onNavigate={navigate} />}
       {page === 'india-rankings' && <NewsRankingDashboard />}
+      {page === 'district-siting' && <DistrictSitingDashboard />}
       {page === 'data-centers' && <DataCenterDashboard />}
       {page === 'waterbodies' && <WaterBodiesDashboard />}
       {page === 'groundwater' && <GroundWaterDashboard />}

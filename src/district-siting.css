@@ -1,0 +1,110 @@
+/* District siting page: builds on the nd-* system in news-dashboard.css */
+.ds-page code{background:#1b2b23;border:1px solid #31473b;border-radius:6px;padding:2px 6px;font-size:.9em}
+.ds-hero-link{border:1px solid #4b714b;border-radius:99px;color:#c8f46f;font-size:13px;padding:7px 12px;text-decoration:none}
+.ds-hero-link:hover{background:#22382a}
+
+/* finding card */
+.ds-finding small{margin-top:16px}
+.ds-corr{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}
+.ds-corr li{display:grid;grid-template-columns:128px minmax(60px,1fr) 44px;align-items:center;gap:10px;font-size:13px;color:#b5c5b8}
+.ds-corr strong{text-align:right;color:#eef2eb;font-variant-numeric:tabular-nums}
+.ds-corr-track{position:relative;height:8px;background:linear-gradient(#4a6450,#4a6450) center/1px 100% no-repeat,#22332b;border-radius:4px}
+.ds-corr-track i{position:absolute;top:0;bottom:0;border-radius:3px}
+.ds-corr-track i.pos{background:#c8f46f}
+.ds-corr-track i.neg{background:#9ec952}
+
+/* controls: one row above the charts */
+.ds-controls{display:flex;flex-wrap:wrap;align-items:end;gap:14px}
+.ds-controls .nd-tabs{flex:1 1 560px}
+.ds-select{display:grid;gap:6px;font-size:12px;color:#9caf9d;text-transform:uppercase;letter-spacing:.1em;font-weight:700}
+.ds-select select{background:#19271f;border:1px solid #415b43;border-radius:9px;color:#eef4e9;padding:11px 12px;font-size:14px;text-transform:none;letter-spacing:0;font-weight:500;min-width:210px}
+.ds-select select:focus{border-color:#c8f46f;outline:none}
+.ds-check{display:flex;align-items:center;gap:8px;color:#b5c6b8;font-size:14px;white-space:nowrap}
+.ds-check input{accent-color:#c8f46f;width:16px;height:16px}
+.ds-chip{background:transparent;border:1px solid #4b714b;color:#c8f46f;border-radius:99px;padding:7px 12px;font-size:13px;cursor:pointer}
+.ds-chip:hover{background:#22382a}
+
+/* map + detail */
+.ds-main-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(340px,.85fr);gap:18px;margin-top:22px;align-items:start}
+.ds-map-wrap,.ds-profile-wrap{position:relative}
+.ds-map{display:block;width:100%;height:auto;max-height:820px;margin-top:14px;background:#101a17;border-radius:12px}
+.ds-district{cursor:pointer;transition:filter .12s}
+.ds-district:hover{filter:brightness(1.25)}
+.ds-band-lines line{stroke:#e9efe4;opacity:.55}
+.ds-band-lines text{fill:#e9efe4;font-weight:700;paint-order:stroke;stroke:#101a17;stroke-width:3px}
+.ds-market{fill:#f3f0e8;stroke:#14201c;cursor:default}
+.ds-cable{fill:#14201c;stroke:#f3f0e8;cursor:default}
+.ds-legend{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 24px;margin-top:16px}
+.ds-legend-title{display:block;font-size:12px;color:#9caf9d;margin-bottom:8px}
+.ds-legend-swatches{display:flex;gap:2px}
+.ds-legend-swatches div{display:grid;gap:4px;min-width:62px}
+.ds-legend-swatches i{display:block;height:10px;border-radius:2px}
+.ds-legend-swatches small{font-size:11px;color:#a5baa9;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ds-legend-keys{display:grid;grid-template-columns:repeat(2,auto);gap:8px 18px;align-content:end;font-size:12px;color:#b5c6b8}
+.ds-legend-keys span{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.ds-legend-keys i{display:inline-block}
+.ds-key-nodata{width:12px;height:12px;border-radius:2px;background:#26302b;border:1px solid #3d4b43}
+.ds-key-market{width:11px;height:11px;border-radius:50%;background:#f3f0e8;box-shadow:0 0 0 1.5px #14201c}
+.ds-key-cable{width:9px;height:9px;transform:rotate(45deg);border:1.5px solid #f3f0e8;background:#14201c}
+.ds-key-band{width:16px;border-top:1.5px dashed #e9efe4}
+
+.ds-tooltip{position:absolute;z-index:5;pointer-events:none;display:grid;gap:3px;max-width:240px;background:#0c1311f2;border:1px solid #44643d;border-radius:9px;padding:10px 12px;font-size:12px;color:#c5d1c6;box-shadow:0 10px 30px #0006}
+.ds-tooltip strong{color:#f4f8ee;font-size:13px}
+
+.ds-detail .nd-detail-title h2{font-size:34px}
+.ds-coords{margin:6px 0 0;color:#93a99a;font-size:13px;font-variant-numeric:tabular-nums}
+.ds-status{border-radius:99px;padding:6px 10px;font-size:12px;font-weight:800;white-space:nowrap}
+.ds-status.hyper{background:#c8f46f;color:#142014}
+.ds-status.ok{background:#27543d;color:#baf2ac}
+.ds-status.fail{background:#513a31;color:#ffc3a5}
+.ds-gates{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}
+.ds-gates>span{display:inline-flex;align-items:center;gap:6px;border:1px solid #33483b;border-radius:7px;padding:5px 8px;font-size:12px;color:#d9e4d9}
+.ds-gates b{font-size:12px}
+.ds-gates .pass b{color:#0aac23}
+.ds-gates .fail{border-color:#6a4637}
+.ds-gates .fail b{color:#eb6263}
+.ds-facts{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;border-top:1px solid #33483b;padding-top:16px;margin-top:16px}
+.ds-facts h3{grid-column:1/-1;font-size:15px;margin:6px 0 2px}
+.ds-fact{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:#a6bdab;border-bottom:1px solid #22352c;padding-bottom:6px}
+.ds-fact strong{color:#eef2eb;font-variant-numeric:tabular-nums;text-align:right}
+
+/* bands */
+.ds-bands{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ds-band{border:1px solid #294039;background:#14201c;border-radius:14px;padding:20px}
+.ds-band h3{margin:0;font-size:21px;letter-spacing:-.03em}
+.ds-band-counts{color:#a6bdab;font-size:13px;margin:8px 0 16px}
+.ds-band-counts strong{color:#eef2eb}
+.ds-band-stat{display:grid;grid-template-columns:1fr auto;gap:4px 10px;font-size:12px;color:#a6bdab;margin-bottom:10px}
+.ds-band-stat strong{color:#eef2eb;font-variant-numeric:tabular-nums}
+.ds-band-stat div{grid-column:1/-1;height:5px;background:#26382e;border-radius:3px;overflow:hidden}
+.ds-band-stat i{display:block;height:100%;background:#9ec952;border-radius:3px}
+.ds-band-top{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#9caf9d;font-weight:750;margin:16px 0 6px}
+.ds-band ol{margin:0;padding-left:20px;color:#9caf9d;font-size:13px;display:grid;gap:4px}
+.ds-band li button{background:none;border:0;padding:0;color:#d9f2c0;cursor:pointer;text-align:left;font-size:13px}
+.ds-band li button:hover{color:#c8f46f;text-decoration:underline}
+
+/* latitude profile */
+.ds-profile{display:block;width:100%;height:auto;max-height:520px}
+.ds-axis text{fill:#93a99a;font-size:11px;font-variant-numeric:tabular-nums}
+.ds-axis line.grid{stroke:#22352c}
+.ds-axis line.edge{stroke:#6f8d76;stroke-dasharray:5 4}
+.ds-axis line.tick{stroke:#4a6450}
+.ds-axis-title{fill:#a6bdab;font-size:12px}
+.ds-band-label{fill:#6f8d76;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.ds-dot{fill:#c8f46f;fill-opacity:.55;stroke:#14201c;stroke-width:1}
+.ds-dot-hit{cursor:pointer}
+.ds-dot-hit:hover .ds-dot{fill-opacity:1}
+.ds-dot-selected{fill:none;stroke:#ffffff;stroke-width:2}
+.ds-rho{color:#eef2eb}
+
+/* table */
+.ds-table-filters{display:flex;flex-wrap:wrap;align-items:end;gap:12px}
+.ds-table-filters .ds-select select{min-width:180px}
+.ds-ws{margin-left:8px;font-size:10px;text-transform:uppercase;letter-spacing:.08em;background:#2c4a31;color:#c8f46f;border-radius:5px;padding:2px 6px;vertical-align:middle}
+.ds-status-cell{max-width:240px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#b5c6b8!important}
+.ds-more{display:block;width:100%;background:#1b2b23;border:0;border-top:1px solid #283b32;color:#c8f46f;padding:13px;font-size:14px;cursor:pointer}
+.ds-more:hover{background:#22382a}
+.ds-pad{padding:20px 24px}
+
+@media(max-width:1100px){.ds-main-grid{grid-template-columns:1fr}.ds-bands{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.ds-bands{grid-template-columns:1fr}.ds-facts{grid-template-columns:1fr}.ds-select select{min-width:0;width:100%}.ds-controls .ds-select,.ds-table-filters .ds-select{flex:1 1 100%}.ds-legend-keys{grid-template-columns:1fr}}

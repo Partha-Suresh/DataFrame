@@ -1,0 +1,718 @@
+State_Standard,District_Standard,gw_latitude,gw_longitude,gw_well_records,district_id,geocode_method
+Andaman And Nicobar Islands,North And Middle Andaman,12.6508,92.88391,660.0,IN-AN-D369,name_match
+Andaman And Nicobar Islands,South Andamans,11.67009,92.7277,1179.0,IN-AN-D370,name_match
+Andhra Pradesh,Alluri Sitharama Raju,17.78168,82.2194,910.0,IN-AP-D094,well_median_point_in_polygon
+Andhra Pradesh,Anakapalli,17.6723,82.80249,575.0,IN-AP-D094,well_median_point_in_polygon
+Andhra Pradesh,Ananthapuramu,14.8,77.3837,833.0,IN-AP-D119,name_match
+Andhra Pradesh,Annamayya,13.94948,78.75694,811.0,IN-AP-D195,well_median_point_in_polygon
+Andhra Pradesh,Bapatla,15.91667,80.35452,526.0,IN-AP-D109,well_median_point_in_polygon
+Andhra Pradesh,Chittoor,13.30167,79.004018,791.0,IN-AP-D197,name_match
+Andhra Pradesh,Dr. B.R. Ambedkar Konaseema,16.7029,81.95389,655.0,IN-AP-D107,well_median_point_in_polygon
+Andhra Pradesh,East Godavari,17.02778,81.7416,608.0,IN-AP-D107,name_match
+Andhra Pradesh,Eluru,16.88056,81.16667,752.0,IN-AP-D147,well_median_point_in_polygon
+Andhra Pradesh,Guntur,16.28889,80.45335,529.0,IN-AP-D106,name_match
+Andhra Pradesh,Kakinada,17.1007,82.23806,531.0,IN-AP-D107,well_median_point_in_polygon
+Andhra Pradesh,Krishna,16.3092039,80.98194,579.0,IN-AP-D101,name_match
+Andhra Pradesh,Kurnool,15.7079,77.4582,896.0,IN-AP-D110,name_match
+Andhra Pradesh,Nandyal,15.46921,78.45584500000001,664.0,IN-AP-D110,well_median_point_in_polygon
+Andhra Pradesh,Ntr,16.87677,80.52444,629.0,IN-TG-D163,well_median_point_in_polygon
+Andhra Pradesh,Palnadu,16.4451,79.9133,1174.0,IN-AP-D106,well_median_point_in_polygon
+Andhra Pradesh,Parvathipuram Manyam,18.68731,83.5286,406.0,IN-AP-D089,well_median_point_in_polygon
+Andhra Pradesh,Prakasam,15.5579,79.5942,1086.0,IN-AP-D109,name_match
+Andhra Pradesh,Sri Potti Sriramulu Nellore,14.6016667,79.7661,1211.0,IN-AP-D120,well_median_point_in_polygon
+Andhra Pradesh,Sri Sathya Sai,14.04,77.71667,1209.0,IN-AP-D119,well_median_point_in_polygon
+Andhra Pradesh,Srikakulam,18.63045,84.12634,977.0,IN-AP-D088,name_match
+Andhra Pradesh,Tirupati,13.69716,79.80083333,1067.0,IN-AP-D197,well_median_point_in_polygon
+Andhra Pradesh,Visakhapatnam,17.7801,83.3258,261.0,IN-AP-D094,name_match
+Andhra Pradesh,Vizianagaram,18.15,83.34872,648.0,IN-AP-D089,name_match
+Andhra Pradesh,West Godavari,16.586,81.6052,443.0,IN-AP-D147,name_match
+Andhra Pradesh,Y.S.R.,14.65,78.66292,848.0,IN-AP-D195,name_match
+Arunachal Pradesh,Changlang,27.41667,96.045831665,100.0,IN-AR-D269,name_match
+Arunachal Pradesh,East Siang,27.91333,95.31139,114.0,IN-AR-D327,name_match
+Arunachal Pradesh,Kamle,27.81667,94.31667,11.0,IN-AR-D368,name_match
+Arunachal Pradesh,Lohit,27.79096,96.17737,3.0,IN-AR-D328,name_match
+Arunachal Pradesh,Lower Dibang Valley,27.97171,95.75741,4.0,IN-AR-D362,name_match
+Arunachal Pradesh,Lower Subansiri,27.40475,94.15225,13.0,IN-AR-D330,name_match
+Arunachal Pradesh,Namsai,27.66667,95.875,39.0,IN-AR-D349,name_match
+Arunachal Pradesh,Papum Pare,27.10528,93.74131,137.0,IN-AR-D272,name_match
+Arunachal Pradesh,Tirap,27.01667,95.46667,75.0,IN-AR-D274,name_match
+Assam,Bajali,26.49028,91.075,59.0,IN-AS-D289,well_median_point_in_polygon
+Assam,Baksa,26.677,91.344,35.0,IN-AS-D284,name_match
+Assam,Barpeta,26.44056,91.1,77.0,IN-AS-D289,name_match
+Assam,Biswanath,26.84083,93.41639,252.0,IN-AS-D343,name_match
+Assam,Bongaigaon,26.36667,90.61667,216.0,IN-AS-D293,name_match
+Assam,Cachar,24.83333,92.88,488.0,IN-AS-D308,name_match
+Assam,Charaideo,27.08333,95.09167,52.0,IN-AS-D341,name_match
+Assam,Chirang,26.53333,90.571965,56.0,IN-AS-D283,name_match
+Assam,Darrang,26.5,92.125,154.0,IN-AS-D287,name_match
+Assam,Dhemaji,27.54722,94.72222,318.0,IN-AS-D268,name_match
+Assam,Dhubri,26.20278,90.13889,212.0,IN-AS-D294,name_match
+Assam,Dibrugarh,27.38194,94.96729,194.0,IN-AS-D270,name_match
+Assam,Goalpara,26.03333,90.70083,321.0,IN-AS-D297,name_match
+Assam,Golaghat,26.54167,93.84502499999999,172.0,IN-AS-D279,name_match
+Assam,Hailakandi,24.62917,92.60056,106.0,IN-AS-D311,name_match
+Assam,Hojai,25.91306,92.96167,74.0,IN-AS-D344,name_match
+Assam,Jorhat,26.70833,94.21639,281.0,IN-AS-D276,name_match
+Assam,Kamrup,26.220016649999998,91.58633,342.0,IN-AS-D292,name_match
+Assam,Kamrup Metro,26.11889,91.9,300.0,IN-AS-D295,name_match
+Assam,Karbi Anglong,26.05889,93.45,536.0,IN-AS-D346,name_match
+Assam,Karimganj,24.64167,92.41389,219.0,IN-AS-D310,name_match
+Assam,Kokrajhar,26.43337,90.06667,93.0,IN-AS-D286,name_match
+Assam,Lakhimpur,27.16667,94.02306,462.0,IN-AS-D273,name_match
+Assam,Marigaon,26.22667,92.29167,238.0,IN-AS-D291,name_match
+Assam,Nagaon,26.34556,92.78333,530.0,IN-AS-D285,name_match
+Assam,Nalbari,26.475,91.34863,67.0,IN-AS-D290,name_match
+Assam,Sivasagar,27.01528,94.70833,157.0,IN-AS-D275,name_match
+Assam,Sonitpur,26.73611,92.78611,297.0,IN-AS-D278,name_match
+Assam,South Salmara Mancachar,25.63333,89.88333,11.0,IN-AS-D345,well_median_point_in_polygon
+Assam,Tamulpur,26.61,91.61699999999999,76.0,IN-AS-D284,well_median_point_in_polygon
+Assam,Tinsukia,27.39361,95.64167,324.0,IN-AS-D267,name_match
+Assam,Udalguri,26.71389,91.98333,282.0,IN-AS-D282,name_match
+Assam,West Karbi Anglong,25.86333,92.76833,127.0,IN-AS-D347,name_match
+Bihar,Araria,26.25194,87.25194,136.0,IN-BR-D586,name_match
+Bihar,Arwal,25.2,84.76667,177.0,IN-BR-D578,name_match
+Bihar,Aurangabad,24.7875,84.425,291.0,IN-BR-D711,name_match
+Bihar,Banka,24.89583,86.90417,277.0,IN-BR-D494,name_match
+Bihar,Begusarai,25.45833,86.14583,486.0,IN-BR-D574,name_match
+Bihar,Bhagalpur,25.24167,86.98333,350.0,IN-BR-D575,name_match
+Bihar,Bhojpur,25.5725,84.625,548.0,IN-BR-D471,name_match
+Bihar,Buxar,25.57083,84.12944,355.0,IN-BR-D473,name_match
+Bihar,Darbhanga,26.06667,85.975,269.0,IN-BR-D478,name_match
+Bihar,Gaya,24.7825,84.99167,325.0,IN-BR-D499,name_match
+Bihar,Gopalganj,26.44167,84.36889,368.0,IN-BR-D448,name_match
+Bihar,Jamui,24.79444,86.36278,271.0,IN-BR-D492,name_match
+Bihar,Jehanabad,25.1625,85.01333,155.0,IN-BR-D579,name_match
+Bihar,Kaimur (Bhabua),25.1125,83.575,267.0,IN-BR-D486,name_match
+Bihar,Katihar,25.50028,87.40417,403.0,IN-BR-D463,name_match
+Bihar,Khagaria,25.49167,86.59889,291.0,IN-BR-D470,name_match
+Bihar,Kishanganj,26.325,87.9375,164.0,IN-BR-D616,name_match
+Bihar,Lakhisarai,25.18333,86.10028,167.0,IN-BR-D576,name_match
+Bihar,Madhepura,25.88333,86.90556,265.0,IN-BR-D585,name_match
+Bihar,Madhubani,26.42417,86.12028,471.0,IN-BR-D588,name_match
+Bihar,Munger,25.19472,86.50528,223.0,IN-BR-D506,name_match
+Bihar,Muzaffarpur,26.14333,85.35417,572.0,IN-BR-D584,name_match
+Bihar,Nalanda,25.20306,85.48972499999999,526.0,IN-BR-D580,name_match
+Bihar,Nawada,24.85,85.64583,258.0,IN-BR-D498,name_match
+Bihar,Pashchim Champaran,27.08111,84.41667,308.0,IN-BR-D413,name_match
+Bihar,Patna,25.505,85.05,628.0,IN-BR-D581,name_match
+Bihar,Purbi Champaran,26.61,84.84167,498.0,IN-BR-D430,name_match
+Bihar,Purnia,25.775,87.27111,295.0,IN-BR-D589,name_match
+Bihar,Rohtas,25.0625,84.05861,342.0,IN-BR-D487,name_match
+Bihar,Saharsa,25.875,86.6125,271.0,IN-BR-D479,name_match
+Bihar,Samastipur,25.76667,85.80028,367.0,IN-BR-D460,name_match
+Bihar,Saran,25.82583,84.75056,516.0,IN-BR-D582,name_match
+Bihar,Sheikhpura,25.21667,85.7925,99.0,IN-BR-D577,name_match
+Bihar,Sheohar,26.50833,85.3,36.0,IN-BR-D445,name_match
+Bihar,Sitamarhi,26.59583,85.50417,282.0,IN-BR-D443,name_match
+Bihar,Siwan,26.16222,84.375,365.0,IN-BR-D583,name_match
+Bihar,Supaul,26.26694,86.83806,379.0,IN-BR-D587,name_match
+Bihar,Vaishali,25.825,85.34583,338.0,IN-BR-D573,name_match
+Chandigarh,Chandigarh,30.7125,76.78056,236.0,IN-CH-D665,name_match
+Chhattisgarh,Balod,20.792830000000002,81.18111,664.0,IN-CT-D203,name_match
+Chhattisgarh,Balodabazar-Bhatapara,21.625,82.10056,525.0,IN-CT-D235,well_median_point_in_polygon
+Chhattisgarh,Balrampur Ramanujganj,23.45,83.46722,358.0,IN-CT-D712,well_median_point_in_polygon
+Chhattisgarh,Bastar,19.14028,81.87417,414.0,IN-CT-D149,name_match
+Chhattisgarh,Bemetara,21.70639,81.475,563.0,IN-CT-D227,well_median_point_in_polygon
+Chhattisgarh,Bijapur,18.85556,80.81888889,97.0,IN-CT-D250,name_match
+Chhattisgarh,Bilaspur,22.19444,82.08556,1030.0,IN-CT-D253,name_match
+Chhattisgarh,Dakshin Bastar Dantewada,18.80833,81.33056,159.0,IN-CT-D148,name_match
+Chhattisgarh,Dhamtari,20.59583,81.80278,727.0,IN-CT-D189,name_match
+Chhattisgarh,Durg,21.13694,81.41944,671.0,IN-CT-D153,name_match
+Chhattisgarh,Gariyaband,20.75889,82.12556,534.0,IN-CT-D151,well_median_point_in_polygon
+Chhattisgarh,Gaurela Pendra Marwahi,22.88333,81.98611,388.0,IN-CT-D253,well_median_point_in_polygon
+Chhattisgarh,Janjgir-Champa,21.925,82.57917,654.0,IN-CT-D222,name_match
+Chhattisgarh,Jashpur,22.74194,83.81111,1260.0,IN-CT-D560,name_match
+Chhattisgarh,Kabeerdham,22.15167,81.23833,285.0,IN-CT-D216,name_match
+Chhattisgarh,Khairagarh Chhuikhadan Gandai,21.43333,80.99583,313.0,IN-CT-D228,well_median_point_in_polygon
+Chhattisgarh,Kondagaon,19.72083,81.69722,339.0,IN-CT-D150,name_match
+Chhattisgarh,Korba,22.38083,82.55417,1233.0,IN-CT-D566,name_match
+Chhattisgarh,Korea,23.30667,82.52639,379.0,IN-CT-D537,well_median_point_in_polygon
+Chhattisgarh,Mahasamund,21.215,82.42194,763.0,IN-CT-D051,name_match
+Chhattisgarh,Manendragarh Chirmiri Bharatpur Mcb,23.30028,82.25555,445.0,IN-CT-D537,well_median_point_in_polygon
+Chhattisgarh,Mohla Manpur Ambagarh Chouki,20.70278,80.74306,144.0,IN-CT-D228,well_median_point_in_polygon
+Chhattisgarh,Mungeli,22.15278,81.74583,441.0,IN-CT-D236,name_match
+Chhattisgarh,Narayanpur,19.66389,81.43056,45.0,IN-CT-D082,name_match
+Chhattisgarh,Raigarh,22.23139,83.3125,1401.0,IN-CT-D252,name_match
+Chhattisgarh,Raipur,21.25944,81.67889,1311.0,IN-CT-D152,name_match
+Chhattisgarh,Rajnandgaon,21.12389,80.99101999999999,684.0,IN-CT-D228,name_match
+Chhattisgarh,Sakti,21.83333,82.9625,298.0,IN-CT-D222,well_median_point_in_polygon
+Chhattisgarh,Sarangarh Bilaigarh,21.5875,83.11667,370.0,IN-CT-D252,well_median_point_in_polygon
+Chhattisgarh,Sukma,18.39167,81.55417,74.0,IN-CT-D264,name_match
+Chhattisgarh,Surajpur,23.24722,82.87278,750.0,IN-CT-D590,name_match
+Chhattisgarh,Surguja,22.98056,83.23028,694.0,IN-CT-D591,name_match
+Chhattisgarh,Uttar Bastar Kanker,20.30139,81.39389,379.0,IN-CT-D072,name_match
+Dadra And Nagar Haveli And Daman And Diu,Dadra And Nagar Haveli,,,,IN-DH-D191,name_match
+Dadra And Nagar Haveli And Daman And Diu,Daman,,,,IN-DH-D260,name_match
+Dadra And Nagar Haveli And Daman And Diu,Diu,,,,IN-DH-D261,name_match
+Delhi,Central,28.68917,77.22778,242.0,IN-DL-D375,well_median_point_in_polygon
+Delhi,East,28.61639,77.30444,134.0,IN-DL-D375,well_median_point_in_polygon
+Delhi,Nazul Land,28.60833,77.26611,82.0,IN-DL-D375,well_median_point_in_polygon
+Delhi,New Delhi,28.5961111,77.19861,807.0,IN-DL-D375,well_median_point_in_polygon
+Delhi,North,28.80556,77.12944,574.0,IN-DL-D375,well_median_point_in_polygon
+Delhi,North East,28.70417,77.27417,54.0,IN-DL-D375,well_median_point_in_polygon
+Delhi,North West,28.7197222,77.0225,358.0,IN-DL-D375,well_median_point_in_polygon
+Delhi,Shahdara,28.66111,77.30306,61.0,IN-DL-D375,well_median_point_in_polygon
+Delhi,South,28.47694,77.18944,362.0,IN-DL-D375,well_median_point_in_polygon
+Delhi,South East,28.52889,77.27333,164.0,IN-DL-D375,well_median_point_in_polygon
+Delhi,South West,28.56667,76.95333,482.0,IN-DL-D375,well_median_point_in_polygon
+Delhi,West,28.64861,77.07417,236.0,IN-DL-D375,well_median_point_in_polygon
+Goa,North Goa,15.61013,73.87588,770.0,IN-GA-D113,name_match
+Goa,South Goa,15.19028,74.08075,772.0,IN-GA-D117,name_match
+Gujarat,Ahmedabad,22.99167,72.09772,607.0,IN-GJ-D540,name_match
+Gujarat,Amreli,21.397,71.258,1405.0,IN-GJ-D186,name_match
+Gujarat,Anand,22.42083,72.83333,428.0,IN-GJ-D615,name_match
+Gujarat,Arvalli,23.375,73.30266,442.0,IN-GJ-D592,well_median_point_in_polygon
+Gujarat,Banas Kantha,24.39417,72.29583,878.0,IN-GJ-D758,name_match
+Gujarat,Bharuch,21.67619,72.82083,1004.0,IN-GJ-D214,name_match
+Gujarat,Bhavnagar,21.55,71.875,1042.0,IN-GJ-D242,name_match
+Gujarat,Botad,22.15,71.69167,310.0,IN-GJ-D237,name_match
+Gujarat,Chhotaudepur,22.211,73.94167,755.0,IN-GJ-D238,well_median_point_in_polygon
+Gujarat,Dahod,22.80927,74.09700000000001,692.0,IN-GJ-D550,name_match
+Gujarat,Dangs,20.758,73.67917,668.0,IN-GJ-D188,well_median_point_in_polygon
+Gujarat,Devbhumi Dwarka,22.17083,69.38928,838.0,IN-GJ-D247,name_match
+Gujarat,Gandhinagar,23.18764,72.64167,127.0,IN-GJ-D539,name_match
+Gujarat,Gir Somnath,20.925,70.69167,570.0,IN-GJ-D239,name_match
+Gujarat,Jamnagar,22.34013,70.16667,854.0,IN-GJ-D246,name_match
+Gujarat,Junagadh,21.22,70.21667,1205.0,IN-GJ-D244,name_match
+Gujarat,Kachchh,23.3,69.66667,1687.0,IN-GJ-D612,well_median_point_in_polygon
+Gujarat,Kheda,22.7625,73.058,413.0,IN-GJ-D614,name_match
+Gujarat,Mahesana,23.72,72.45,794.0,IN-GJ-D521,well_median_point_in_polygon
+Gujarat,Mahisagar,23.16806,73.608,449.0,IN-GJ-D593,name_match
+Gujarat,Morbi,22.858,70.808,554.0,IN-GJ-D617,name_match
+Gujarat,Narmada,21.733,73.62,469.0,IN-GJ-D220,name_match
+Gujarat,Navsari,20.805,73.096,555.0,IN-GJ-D258,name_match
+Gujarat,Panch Mahals,22.725,73.60972,490.0,IN-GJ-D547,well_median_point_in_polygon
+Gujarat,Patan,23.75833,71.89722,411.0,IN-GJ-D517,name_match
+Gujarat,Porbandar,21.681,69.68583,661.0,IN-GJ-D218,name_match
+Gujarat,Rajkot,22.044,70.69583,1024.0,IN-GJ-D241,name_match
+Gujarat,Sabar Kantha,23.874,73.0375,811.0,IN-GJ-D611,name_match
+Gujarat,Surat,21.27917,73.09778,979.0,IN-GJ-D230,name_match
+Gujarat,Surendranagar,22.775,71.658,1047.0,IN-GJ-D613,name_match
+Gujarat,Tapi,21.2125,73.58,445.0,IN-GJ-D232,name_match
+Gujarat,Vadodara,22.30472,73.29089,527.0,IN-GJ-D205,name_match
+Gujarat,Valsad,20.41,73.025,608.0,IN-GJ-D054,name_match
+Haryana,Ambala,30.35,76.96667,777.0,IN-HR-D710,name_match
+Haryana,Bhiwani,28.80778,75.91667,1517.0,IN-HR-D701,name_match
+Haryana,Charki Dadri,28.59583,76.26667,514.0,IN-HR-D598,well_median_point_in_polygon
+Haryana,Faridabad,28.34583,77.335,215.0,IN-HR-D384,name_match
+Haryana,Fatehabad,29.52917,75.59722,522.0,IN-HR-D687,name_match
+Haryana,Gurugram,28.35694,76.91667,316.0,IN-HR-D383,name_match
+Haryana,Hisar,29.22083,75.82222,1191.0,IN-HR-D690,name_match
+Haryana,Jhajjar,28.62,76.63333,710.0,IN-HR-D376,name_match
+Haryana,Jind,29.40556,76.307635,964.0,IN-HR-D686,name_match
+Haryana,Kaithal,29.74167,76.4,586.0,IN-HR-D681,name_match
+Haryana,Karnal,29.69167,76.90486,1316.0,IN-HR-D684,name_match
+Haryana,Kurukshetra,30.01889,76.76667,801.0,IN-HR-D677,name_match
+Haryana,Mahendragarh,28.17333,76.13861,347.0,IN-HR-D385,name_match
+Haryana,Nuh,27.97778,77.02083,446.0,IN-HR-D390,name_match
+Haryana,Palwal,28.0625,77.33611,432.0,IN-HR-D393,name_match
+Haryana,Panchkula,30.66472,76.94222,421.0,IN-HR-D709,name_match
+Haryana,Panipat,29.32,76.85,500.0,IN-HR-D692,name_match
+Haryana,Rewari,28.20667,76.55333,476.0,IN-HR-D386,name_match
+Haryana,Rohtak,28.89167,76.57028,605.0,IN-HR-D702,name_match
+Haryana,Sirsa,29.72778,74.84167,1148.0,IN-HR-D682,name_match
+Haryana,Sonipat,29.075,76.79167,1034.0,IN-HR-D695,name_match
+Haryana,Yamunanagar,30.25,77.24583,579.0,IN-HR-D673,name_match
+Himachal Pradesh,Bilaspur,31.42528,76.71583,21.0,IN-HP-D718,name_match
+Himachal Pradesh,Chamba,32.34004,76.09406,5.0,IN-HP-D637,name_match
+Himachal Pradesh,Hamirpur,31.69194,76.42417,70.0,IN-HP-D715,name_match
+Himachal Pradesh,Kangra,32.10667,76.08485999999999,802.0,IN-HP-D641,name_match
+Himachal Pradesh,Kullu,31.90833,77.12917,75.0,IN-HP-D642,name_match
+Himachal Pradesh,Mandi,31.60833,76.94583,233.0,IN-HP-D645,name_match
+Himachal Pradesh,Sirmaur,30.49028,77.52083,348.0,IN-HP-D660,name_match
+Himachal Pradesh,Solan,31.12152665,76.66722,312.0,IN-HP-D653,name_match
+Himachal Pradesh,Una,31.5625,76.175,694.0,IN-HP-D647,name_match
+Jammu And Kashmir,Bandipora,34.38368,74.52757,3.0,IN-JK-D621,name_match
+Jammu And Kashmir,Baramulla,34.25883,74.42944,23.0,IN-JK-D622,name_match
+Jammu And Kashmir,Ganderbal,34.18825,74.80200500000001,2.0,IN-JK-D623,name_match
+Jammu And Kashmir,Jammu,32.7615,74.774925,98.0,IN-JK-D638,name_match
+Jammu And Kashmir,Kathua,32.43933,75.37046000000001,40.0,IN-JK-D639,name_match
+Jammu And Kashmir,Kupwara,34.48806,74.25916,41.0,IN-JK-D620,name_match
+Jammu And Kashmir,Poonch,33.61537,74.173265,4.0,IN-JK-D629,well_median_point_in_polygon
+Jammu And Kashmir,Pulwama,33.91389,75.03472,1.0,IN-JK-D628,name_match
+Jammu And Kashmir,Rajouri,33.148979999999995,74.316945,40.0,IN-JK-D632,name_match
+Jammu And Kashmir,Reasi,33.09217,74.63972,11.0,IN-JK-D634,name_match
+Jammu And Kashmir,Samba,32.55295,75.078005,38.0,IN-JK-D707,name_match
+Jammu And Kashmir,Srinagar,34.09044,74.88317,3.0,IN-JK-D626,name_match
+Jammu And Kashmir,Udhampur,32.89249,75.14312,29.0,IN-JK-D706,name_match
+Jharkhand,Bokaro,23.7125,86.0875,292.0,IN-JH-D533,name_match
+Jharkhand,Chatra,24.08083,85.02469,212.0,IN-JH-D514,name_match
+Jharkhand,Deoghar,24.3,86.84028,247.0,IN-JH-D511,name_match
+Jharkhand,Dhanbad,23.79583,86.43333,290.0,IN-JH-D528,name_match
+Jharkhand,Dumka,24.26667,87.18611,426.0,IN-JH-D508,name_match
+Jharkhand,East Singhbum,22.59583,86.44195,377.0,IN-JH-D564,well_median_point_in_polygon
+Jharkhand,Garhwa,24.1814,83.71111,145.0,IN-JH-D515,name_match
+Jharkhand,Giridih,24.22222,86.15,374.0,IN-JH-D507,name_match
+Jharkhand,Godda,24.94166835,87.28889,260.0,IN-JH-D489,name_match
+Jharkhand,Gumla,23.05722,84.55416667,383.0,IN-JH-D549,name_match
+Jharkhand,Hazaribagh,24.01556,85.35611,274.0,IN-JH-D572,name_match
+Jharkhand,Jamtara,23.95833,86.875,125.0,IN-JH-D525,name_match
+Jharkhand,Khunti,23.1125,85.19722,144.0,IN-JH-D557,name_match
+Jharkhand,Koderma,24.44083,85.6,73.0,IN-JH-D571,name_match
+Jharkhand,Latehar,23.84583,84.34583,222.0,IN-JH-D531,name_match
+Jharkhand,Lohardaga,23.51389,84.77917,197.0,IN-JH-D546,name_match
+Jharkhand,Pakur,24.63389,87.67278,190.0,IN-JH-D504,name_match
+Jharkhand,Palamu,24.17917,84.15833,289.0,IN-JH-D512,name_match
+Jharkhand,Ramgarh,23.62917,85.48639,232.0,IN-JH-D534,name_match
+Jharkhand,Ranchi,23.35528,85.36944,537.0,IN-JH-D544,name_match
+Jharkhand,Sahebganj,25.03611,87.70278,260.0,IN-JH-D485,well_median_point_in_polygon
+Jharkhand,Saraikela Kharsawan,22.80736055,86.00056,186.0,IN-JH-D562,name_match
+Jharkhand,Simdega,22.58833,84.68361,229.0,IN-JH-D569,name_match
+Jharkhand,West Singhbhum,22.50444,85.67917,301.0,IN-JH-D567,name_match
+Karnataka,Bagalkote,16.1,75.7056,681.0,IN-KA-D104,name_match
+Karnataka,Ballari,15.1833,76.8592,528.0,IN-KA-D114,name_match
+Karnataka,Belagavi,16.2167,74.7667,2138.0,IN-KA-D102,name_match
+Karnataka,Bengaluru Rural,13.275,77.5417,304.0,IN-KA-D129,name_match
+Karnataka,Bengaluru Urban,12.9283,77.5792,456.0,IN-KA-D131,name_match
+Karnataka,Bidar,17.9133,77.2743,908.0,IN-KA-D095,name_match
+Karnataka,Chamarajanagara,12.0028,77.0356,534.0,IN-KA-D134,name_match
+Karnataka,Chikkaballapura,13.55,77.7625,397.0,IN-KA-D126,name_match
+Karnataka,Chikkamagaluru,13.3958,75.5833,1231.0,IN-KA-D125,name_match
+Karnataka,Chitradurga,14.05,76.3125,819.0,IN-KA-D121,name_match
+Karnataka,Dakshina Kannada,12.8417,75.2,1483.0,IN-KA-D130,name_match
+Karnataka,Davangere,14.3303,75.8833,677.0,IN-KA-D122,well_median_point_in_polygon
+Karnataka,Dharwad,15.4417,75.1458,572.0,IN-KA-D115,name_match
+Karnataka,Gadag,15.425,75.6514,510.0,IN-KA-D112,name_match
+Karnataka,Hassan,12.9447,76.1,1361.0,IN-KA-D127,name_match
+Karnataka,Haveri,14.6667,75.2917,607.0,IN-KA-D118,name_match
+Karnataka,Kalaburagi,17.2917,76.7667,1554.0,IN-KA-D098,name_match
+Karnataka,Kodagu,12.3525,75.85,1120.0,IN-KA-D133,name_match
+Karnataka,Kolar,13.1211,78.3,470.0,IN-KA-D128,name_match
+Karnataka,Koppal,15.5292,76.2958,710.0,IN-KA-D111,name_match
+Karnataka,Mandya,12.5444,76.8,1109.0,IN-KA-D199,name_match
+Karnataka,Mysuru,12.2917,76.3897,1088.0,IN-KA-D200,name_match
+Karnataka,Raichur,16.0667,76.8931,1086.0,IN-KA-D108,name_match
+Karnataka,Ramanagara,12.6667,77.3333,650.0,IN-KA-D198,name_match
+Karnataka,Shivamogga,13.9167,75.2522,1359.0,IN-KA-D123,name_match
+Karnataka,Tumakuru,13.4667,77.0167,1255.0,IN-KA-D196,name_match
+Karnataka,Udupi,13.5153,74.7664,962.0,IN-KA-D124,name_match
+Karnataka,Uttara Kannada,14.5342,74.55,1457.0,IN-KA-D116,name_match
+Karnataka,Vijayanagar,14.8661,76.205,534.0,IN-KA-D114,well_median_point_in_polygon
+Karnataka,Vijayapura,16.8333,76.0167,1384.0,IN-KA-D249,name_match
+Karnataka,Yadgir,16.6,76.7667,659.0,IN-KA-D103,name_match
+Kerala,Alappuzha,9.32904,76.4615,1723.0,IN-KL-D142,name_match
+Kerala,Ernakulam,10.0455,76.4281,2343.0,IN-KL-D141,name_match
+Kerala,Idukki,9.84007,77.0093,1152.0,IN-KL-D140,name_match
+Kerala,Kannur,11.9593,75.4549,1914.0,IN-KL-D201,name_match
+Kerala,Kasaragod,12.4803,75.0957,2030.0,IN-KL-D132,name_match
+Kerala,Kollam,8.94667,76.7611,2046.0,IN-KL-D145,name_match
+Kerala,Kottayam,9.60879,76.6093,1603.0,IN-KL-D143,name_match
+Kerala,Kozhikode,11.4455,75.7969,1660.0,IN-KL-D136,name_match
+Kerala,Malappuram,11.0348,76.0952,2357.0,IN-KL-D137,name_match
+Kerala,Palakkad,10.7822,76.5456,2232.0,IN-KL-D138,name_match
+Kerala,Pathanamthitta,9.33333,76.7541,1621.0,IN-KL-D144,name_match
+Kerala,Thiruvananthapuram,8.611,76.9875,2039.0,IN-KL-D146,name_match
+Kerala,Thrissur,10.4841,76.241,2128.0,IN-KL-D139,name_match
+Kerala,Wayanad,11.7322,76.0734,1372.0,IN-KL-D135,name_match
+Madhya Pradesh,Agar-Malwa,23.78778,76.04444,431.0,IN-MP-D596,name_match
+Madhya Pradesh,Alirajpur,22.35694,74.3525,307.0,IN-MP-D208,name_match
+Madhya Pradesh,Anuppur,23.05611,81.79333,513.0,IN-MP-D552,name_match
+Madhya Pradesh,Ashoknagar,24.617359999999998,77.87472,416.0,IN-MP-D500,name_match
+Madhya Pradesh,Balaghat,21.81278,80.25,1127.0,IN-MP-D219,name_match
+Madhya Pradesh,Barwani,21.87139,75.13611,282.0,IN-MP-D221,name_match
+Madhya Pradesh,Betul,21.85528,77.92083,824.0,IN-MP-D243,name_match
+Madhya Pradesh,Bhind,26.46083,78.73056,655.0,IN-MP-D440,name_match
+Madhya Pradesh,Bhopal,23.27333,77.41778,579.0,IN-MP-D535,name_match
+Madhya Pradesh,Burhanpur,21.41306,76.3725,374.0,IN-MP-D047,name_match
+Madhya Pradesh,Chhatarpur,24.84972,79.60972,1047.0,IN-MP-D608,name_match
+Madhya Pradesh,Chhindwara,22.19556,78.93778,828.0,IN-MP-D209,name_match
+Madhya Pradesh,Damoh,23.89472,79.53667,597.0,IN-MP-D518,name_match
+Madhya Pradesh,Datia,25.89,78.65667,269.0,IN-MP-D605,name_match
+Madhya Pradesh,Dewas,22.69889,76.34722,661.0,IN-MP-D551,name_match
+Madhya Pradesh,Dhar,22.45556,75.12278,968.0,IN-MP-D559,name_match
+Madhya Pradesh,Dindori,22.87556,81.09167,430.0,IN-MP-D555,name_match
+Madhya Pradesh,Guna,24.43833,77.19,629.0,IN-MP-D497,name_match
+Madhya Pradesh,Gwalior,26.03583,78.12306,619.0,IN-MP-D453,name_match
+Madhya Pradesh,Harda,22.29139,76.986110555,370.0,IN-MP-D210,name_match
+Madhya Pradesh,Indore,22.71306,75.83556,658.0,IN-MP-D561,name_match
+Madhya Pradesh,Jabalpur,23.18083,79.94861,719.0,IN-MP-D548,name_match
+Madhya Pradesh,Jhabua,22.90694,74.58806,316.0,IN-MP-D553,name_match
+Madhya Pradesh,Katni,23.82694,80.49861,512.0,IN-MP-D527,name_match
+Madhya Pradesh,Khandwa (East Nimar),21.92972,76.4275,695.0,IN-MP-D217,well_median_point_in_polygon
+Madhya Pradesh,Khargone (West Nimar),22.03056,75.66722,622.0,IN-MP-D211,well_median_point_in_polygon
+Madhya Pradesh,Maihar,24.25972,80.93833,504.0,IN-MP-D496,well_median_point_in_polygon
+Madhya Pradesh,Mandla,22.61389,80.43944,897.0,IN-MP-D563,name_match
+Madhya Pradesh,Mandsaur,24.19,75.34944,822.0,IN-MP-D505,name_match
+Madhya Pradesh,Mauganj,24.70889,81.88611,243.0,IN-MP-D495,well_median_point_in_polygon
+Madhya Pradesh,Morena,26.4052789,77.81444,424.0,IN-MP-D436,name_match
+Madhya Pradesh,Narmadapuram,22.65,77.93889,621.0,IN-MP-D565,well_median_point_in_polygon
+Madhya Pradesh,Narsimhapur,22.95889,79.11514,518.0,IN-MP-D558,well_median_point_in_polygon
+Madhya Pradesh,Neemuch,24.48667,75.14389,733.0,IN-MP-D493,name_match
+Madhya Pradesh,Niwari,25.34472,78.75389,208.0,IN-MP-D719,name_match
+Madhya Pradesh,Pandhurna,21.59306,78.69306,373.0,IN-MP-D209,well_median_point_in_polygon
+Madhya Pradesh,Panna,24.5391689,80.17333,656.0,IN-MP-D610,name_match
+Madhya Pradesh,Raisen,23.26694,78.08333,769.0,IN-MP-D541,name_match
+Madhya Pradesh,Rajgarh,23.83611,76.73472,690.0,IN-MP-D522,name_match
+Madhya Pradesh,Ratlam,23.45694,75.06722,860.0,IN-MP-D532,name_match
+Madhya Pradesh,Rewa,24.79611,81.40889,685.0,IN-MP-D495,name_match
+Madhya Pradesh,Sagar,23.90611,78.80556,1086.0,IN-MP-D516,name_match
+Madhya Pradesh,Satna,24.67056,80.78111,745.0,IN-MP-D496,name_match
+Madhya Pradesh,Sehore,23.02444,77.08278,584.0,IN-MP-D543,name_match
+Madhya Pradesh,Seoni,22.30611,79.72278,1220.0,IN-MP-D207,name_match
+Madhya Pradesh,Shahdol,23.66667,81.43139,603.0,IN-MP-D523,name_match
+Madhya Pradesh,Shajapur,23.38194,76.53806,574.0,IN-MP-D519,name_match
+Madhya Pradesh,Sheopur,25.671945,77.03417,546.0,IN-MP-D454,name_match
+Madhya Pradesh,Shivpuri,25.4225,77.93028,866.0,IN-MP-D465,name_match
+Madhya Pradesh,Sidhi,24.34306,81.82583,774.0,IN-MP-D513,name_match
+Madhya Pradesh,Singrauli,24.12028,82.31778,375.0,IN-MP-D509,name_match
+Madhya Pradesh,Tikamgarh,24.96583,79.02194,394.0,IN-MP-D476,name_match
+Madhya Pradesh,Ujjain,23.33556,75.75889,870.0,IN-MP-D538,name_match
+Madhya Pradesh,Umaria,23.525,80.98278,401.0,IN-MP-D530,name_match
+Madhya Pradesh,Vidisha,23.86306,77.78056,812.0,IN-MP-D520,name_match
+Maharashtra,Ahmednagar,19.34722,74.66667,1559.0,IN-MH-D077,name_match
+Maharashtra,Akola,20.71667,77.00722,792.0,IN-MH-D055,name_match
+Maharashtra,Amravati,21.30833,77.83333,2079.0,IN-MH-D229,name_match
+Maharashtra,Beed,18.91667,75.75833,1007.0,IN-MH-D085,name_match
+Maharashtra,Bhandara,21.13333,79.71667,861.0,IN-MH-D049,name_match
+Maharashtra,Buldhana,20.53333,76.375,1475.0,IN-MH-D053,name_match
+Maharashtra,Chandrapur,20.18333,79.43333,1565.0,IN-MH-D067,name_match
+Maharashtra,Chhatrapati Sambhajinagar,20.03472,75.315,905.0,IN-MH-D248,well_median_point_in_polygon
+Maharashtra,Dharashiv,18.2,76.08056,782.0,IN-MH-D091,well_median_point_in_polygon
+Maharashtra,Dhule,21.0041667,74.7,961.0,IN-MH-D231,name_match
+Maharashtra,Gadchiroli,19.93333,80.09167,1353.0,IN-MH-D064,name_match
+Maharashtra,Gondia,21.2,80.20833,747.0,IN-MH-D048,name_match
+Maharashtra,Hingoli,19.54167,77.13778,558.0,IN-MH-D079,name_match
+Maharashtra,Jalgaon,20.91667,75.57278,1315.0,IN-MH-D050,name_match
+Maharashtra,Jalna,19.81667,75.95833,1063.0,IN-MH-D070,name_match
+Maharashtra,Kolhapur,16.54167,74.17917,985.0,IN-MH-D100,name_match
+Maharashtra,Latur,18.39167,76.75694,960.0,IN-MH-D090,name_match
+Maharashtra,Mumbai,18.93194,72.83111,98.0,IN-MH-D086,name_match
+Maharashtra,Mumbai Suburban,19.13528,72.88722,159.0,IN-MH-D086,well_median_point_in_polygon
+Maharashtra,Nagpur,21.17389,79.06111,2725.0,IN-MH-D234,name_match
+Maharashtra,Nanded,19.21667,77.58139,1255.0,IN-MH-D081,name_match
+Maharashtra,Nandurbar,21.41528,74.17167,501.0,IN-MH-D223,name_match
+Maharashtra,Nashik,20.17667,74.04583,1724.0,IN-MH-D062,name_match
+Maharashtra,Palghar,19.79667,72.925,901.0,IN-MH-D192,name_match
+Maharashtra,Parbhani,19.30833,76.7,725.0,IN-MH-D083,name_match
+Maharashtra,Pune,18.53889,74.025,1389.0,IN-MH-D084,name_match
+Maharashtra,Raigad,18.525225,73.15,920.0,IN-MH-D251,name_match
+Maharashtra,Ratnagiri,17.4025,73.40611,1496.0,IN-MH-D097,name_match
+Maharashtra,Sangli,17.1051372,74.64472,940.0,IN-MH-D099,name_match
+Maharashtra,Satara,17.70833,74.11556,1318.0,IN-MH-D096,name_match
+Maharashtra,Sindhudurg,16.11389,73.68333,1239.0,IN-MH-D105,name_match
+Maharashtra,Solapur,17.71667,75.43222,1515.0,IN-MH-D093,name_match
+Maharashtra,Thane,19.30694,73.26667,514.0,IN-MH-D154,name_match
+Maharashtra,Wardha,20.72806,78.56667,1547.0,IN-MH-D052,name_match
+Maharashtra,Washim,20.230415,77.26555333499999,898.0,IN-MH-D065,name_match
+Maharashtra,Yavatmal,20.19167,78.14917,1842.0,IN-MH-D068,name_match
+Manipur,Jiribam,24.8,93.11667,9.0,IN-MN-D352,name_match
+Manipur,Kangpokpi,25.21337,93.994535,4.0,IN-MN-D353,name_match
+Manipur,Senapati,25.28553,94.02969,4.0,IN-MN-D303,name_match
+Meghalaya,East Garo Hills,25.61249,90.71481,166.0,IN-ML-D324,name_match
+Meghalaya,East Jaintia Hills,25.20694,92.35694,1.0,IN-ML-D304,name_match
+Meghalaya,East Khasi Hills,25.525,91.80556,140.0,IN-ML-D305,name_match
+Meghalaya,Eastern West Khasi Hills,25.57778,91.64167,27.0,IN-ML-D301,well_median_point_in_polygon
+Meghalaya,North Garo Hills,25.88611,90.5125,138.0,IN-ML-D335,name_match
+Meghalaya,Ri Bhoi,25.9,91.88333,98.0,IN-ML-D298,name_match
+Meghalaya,South Garo Hills,25.20167,90.43444,47.0,IN-ML-D307,name_match
+Meghalaya,South West Garo Hills,25.5,89.95833,101.0,IN-ML-D336,name_match
+Meghalaya,West Garo Hills,25.66439,90.22,254.0,IN-ML-D323,name_match
+Meghalaya,West Jaintia Hills,25.32083335,92.10416666500001,42.0,IN-ML-D333,name_match
+Meghalaya,West Khasi Hills,25.55056,90.91861,7.0,IN-ML-D301,name_match
+Mizoram,Champhai,23.46151,93.35463,1.0,IN-MZ-D001,name_match
+Mizoram,Kolasib,24.2429,92.6484,4.0,IN-MZ-D002,name_match
+Mizoram,Lawngtlai,22.61191,92.63897,3.0,IN-MZ-D003,name_match
+Mizoram,Mamit,24.1388,92.335,1.0,IN-MZ-D005,name_match
+Mizoram,Serchhip,23.2813,92.7734,3.0,IN-MZ-D007,name_match
+Nagaland,Dimapur,25.84389,93.74611,175.0,IN-NL-D326,name_match
+Nagaland,Kohima,25.68417,94.10694,45.0,IN-NL-D325,name_match
+Nagaland,Mokokchung,26.49469,94.43311,41.0,IN-NL-D281,name_match
+Nagaland,Mon,26.85833,94.98096000000001,22.0,IN-NL-D277,name_match
+Nagaland,Peren,25.63333,93.67336,18.0,IN-NL-D302,name_match
+Nagaland,Phek,25.68533,94.46259,12.0,IN-NL-D322,name_match
+Nagaland,Tseminyu,25.92594,94.22235,10.0,IN-NL-D325,well_median_point_in_polygon
+Nagaland,Wokha,26.10556,94.25639,20.0,IN-NL-D320,name_match
+Odisha,Anugul,20.89167,85.06306,1216.0,IN-OR-D187,well_median_point_in_polygon
+Odisha,Balangir,20.69778,83.31333,1530.0,IN-OR-D061,name_match
+Odisha,Baleshwar,21.49861,86.79722,872.0,IN-OR-D225,well_median_point_in_polygon
+Odisha,Bargarh,21.24167,83.61528,1651.0,IN-OR-D233,name_match
+Odisha,Bhadrak,21.00306,86.51778,472.0,IN-OR-D056,name_match
+Odisha,Boudh,20.72222,84.30917,1103.0,IN-OR-D063,name_match
+Odisha,Cuttack,20.45694,85.90111,1523.0,IN-OR-D066,name_match
+Odisha,Deogarh,21.52556,84.68333,215.0,IN-OR-D245,name_match
+Odisha,Dhenkanal,20.77917,85.56167,1124.0,IN-OR-D057,name_match
+Odisha,Gajapati,19.08667,84.19194,626.0,IN-OR-D194,name_match
+Odisha,Ganjam,19.51833,84.70444,2606.0,IN-OR-D193,name_match
+Odisha,Jagatsinghapur,20.30528,86.27,457.0,IN-OR-D075,well_median_point_in_polygon
+Odisha,Jajapur,20.82083,86.09583,842.0,IN-OR-D058,well_median_point_in_polygon
+Odisha,Jharsuguda,21.82389,83.96417,337.0,IN-OR-D226,name_match
+Odisha,Kalahandi,19.84222,82.93028,1243.0,IN-OR-D074,name_match
+Odisha,Kandhamal,20.19917,84.15167,618.0,IN-OR-D069,name_match
+Odisha,Kendrapara,20.516109999999998,86.44194,452.0,IN-OR-D190,name_match
+Odisha,Kendujhar,21.58056,85.67833,1811.0,IN-OR-D224,name_match
+Odisha,Khordha,20.23417,85.79667,1205.0,IN-OR-D073,name_match
+Odisha,Koraput,18.925415,82.54667,1444.0,IN-OR-D087,name_match
+Odisha,Malkangiri,18.35667,82.05694,590.0,IN-OR-D092,name_match
+Odisha,Mayurbhanj,21.93194,86.49028,2269.0,IN-OR-D213,name_match
+Odisha,Nabarangpur,19.35,82.40833,593.0,IN-OR-D078,well_median_point_in_polygon
+Odisha,Nayagarh,20.265,85.045,783.0,IN-OR-D071,name_match
+Odisha,Nuapada,20.38139,82.67278,560.0,IN-OR-D060,name_match
+Odisha,Puri,19.90472,85.83222,1593.0,IN-OR-D076,name_match
+Odisha,Rayagada,19.24083,83.55889,580.0,IN-OR-D080,name_match
+Odisha,Sambalpur,21.44444,84.07083,1739.0,IN-OR-D257,name_match
+Odisha,Sonepur,20.99472,83.77,1002.0,IN-OR-D059,well_median_point_in_polygon
+Odisha,Sundargarh,22.20694,84.65277889000001,1716.0,IN-OR-D215,name_match
+Puducherry,Karaikal,10.93333,79.83139,72.0,IN-PY-D254,name_match
+Puducherry,Pondicherry,11.88333,79.78333,63.0,IN-PY-D202,name_match
+Punjab,Amritsar,31.67083,74.89167,641.0,IN-PB-D644,name_match
+Punjab,Barnala,30.3625,75.525,308.0,IN-PB-D670,name_match
+Punjab,Bathinda,30.21361,75.066668335,1120.0,IN-PB-D671,name_match
+Punjab,Faridkot,30.62222,74.81444,466.0,IN-PB-D662,name_match
+Punjab,Fatehgarh Sahib,30.64167,76.40278,513.0,IN-PB-D663,name_match
+Punjab,Fazilka,30.17917,74.191668335,582.0,IN-PB-D655,name_match
+Punjab,Ferozepur,30.85722,74.66667,431.0,IN-PB-D704,name_match
+Punjab,Gurdaspur,31.92222,75.316665,938.0,IN-PB-D640,name_match
+Punjab,Hoshiarpur,31.68611,75.78889,855.0,IN-PB-D643,name_match
+Punjab,Jalandhar,31.16639,75.58889,732.0,IN-PB-D649,name_match
+Punjab,Kapurthala,31.31528,75.39556,413.0,IN-PB-D708,name_match
+Punjab,Ludhiana,30.81944,75.92361,1038.0,IN-PB-D657,name_match
+Punjab,Malerkotla,30.525,75.9,144.0,IN-PB-D669,well_median_point_in_polygon
+Punjab,Mansa,29.92917,75.44028,543.0,IN-PB-D676,name_match
+Punjab,Moga,30.74167,75.16944,472.0,IN-PB-D656,name_match
+Punjab,Pathankot,32.27306,75.58333,428.0,IN-PB-D705,name_match
+Punjab,Patiala,30.35278,76.51333,740.0,IN-PB-D672,name_match
+Punjab,Rupnagar,31.04167,76.5,495.0,IN-PB-D651,name_match
+Punjab,S.A.S Nagar,30.625,76.69583,488.0,IN-PB-D661,name_match
+Punjab,Sangrur,30.09222,75.85556,356.0,IN-PB-D669,name_match
+Punjab,Shahid Bhagat Singh Nagar,31.1097222,76.12222,327.0,IN-PB-D654,name_match
+Punjab,Sri Muktsar Sahib,30.33,74.52222,541.0,IN-PB-D666,name_match
+Punjab,Tarn Taran,31.35417,74.8375,579.0,IN-PB-D650,name_match
+Rajasthan,Ajmer,26.3631,74.846,355.0,IN-RJ-D602,name_match
+Rajasthan,Alwar,27.35,76.7917,442.0,IN-RJ-D394,name_match
+Rajasthan,Anupgarh,29.178649999999998,73.375,252.0,IN-RJ-D675,well_median_point_in_polygon
+Rajasthan,Balotra,25.942,72.356,321.0,IN-RJ-D437,well_median_point_in_polygon
+Rajasthan,Banswara,23.5092,74.3503,909.0,IN-RJ-D529,name_match
+Rajasthan,Baran,25.1083,76.7,480.0,IN-RJ-D484,name_match
+Rajasthan,Barmer,25.7361,71.2333,1379.0,IN-RJ-D437,name_match
+Rajasthan,Beawar,26.0881,74.2,456.0,IN-RJ-D447,well_median_point_in_polygon
+Rajasthan,Bharatpur,27.033,77.383,583.0,IN-RJ-D403,name_match
+Rajasthan,Bhilwara,25.385,74.6259,919.0,IN-RJ-D459,name_match
+Rajasthan,Bikaner,28.2167,73.2875,1612.0,IN-RJ-D699,name_match
+Rajasthan,Bundi,25.4708,75.8667,372.0,IN-RJ-D462,name_match
+Rajasthan,Chittorgarh,24.9333,74.5194,462.0,IN-RJ-D609,name_match
+Rajasthan,Churu,28.413,74.7085,1116.0,IN-RJ-D373,name_match
+Rajasthan,Dausa,26.904,76.408,607.0,IN-RJ-D421,name_match
+Rajasthan,Deeg,27.5333,77.25,391.0,IN-RJ-D403,well_median_point_in_polygon
+Rajasthan,Dholpur,26.755,77.783,474.0,IN-RJ-D433,name_match
+Rajasthan,Didwana-Kuchaman,27.3459,74.5167,420.0,IN-RJ-D405,well_median_point_in_polygon
+Rajasthan,Dudu,26.63515,75.4471,344.0,IN-RJ-D399,well_median_point_in_polygon
+Rajasthan,Dungarpur,23.8167,73.9583,584.0,IN-RJ-D526,name_match
+Rajasthan,Ganganagar,29.5958,73.7333,861.0,IN-RJ-D675,name_match
+Rajasthan,Gangapurcity,26.55,76.6886,242.0,IN-RJ-D441,well_median_point_in_polygon
+Rajasthan,Hanumangarh,29.3792,74.3167,1163.0,IN-RJ-D683,name_match
+Rajasthan,Jaipur,26.888,75.7792,253.0,IN-RJ-D399,name_match
+Rajasthan,Jaipur (Gramin),26.933,75.763,1393.0,IN-RJ-D399,well_median_point_in_polygon
+Rajasthan,Jaisalmer,27.0778,71.2333,1783.0,IN-RJ-D388,name_match
+Rajasthan,Jalore,25.263,72.575,302.0,IN-RJ-D461,name_match
+Rajasthan,Jhalawar,24.3667,76.1761,752.0,IN-RJ-D501,name_match
+Rajasthan,Jhunjhunu,28.108,75.4964,671.0,IN-RJ-D382,name_match
+Rajasthan,Jodhpur,26.3,73.0297,80.0,IN-RJ-D401,name_match
+Rajasthan,Jodhpur (Gramin),26.3167,72.9261,1145.0,IN-RJ-D401,well_median_point_in_polygon
+Rajasthan,Karauli,26.468,76.9333,467.0,IN-RJ-D429,name_match
+Rajasthan,Kekri,26.0333,75.0361,288.0,IN-RJ-D602,well_median_point_in_polygon
+Rajasthan,Khairthal-Tijara,27.8667,76.7333,376.0,IN-RJ-D394,well_median_point_in_polygon
+Rajasthan,Kota,25.2233,76.0889,516.0,IN-RJ-D466,name_match
+Rajasthan,Kotputli-Behror,27.8144,76.3083,345.0,IN-RJ-D394,well_median_point_in_polygon
+Rajasthan,Nagaur,26.9297,74.008,562.0,IN-RJ-D405,name_match
+Rajasthan,Neem Ka Thana,27.733,75.8167,121.0,IN-RJ-D392,well_median_point_in_polygon
+Rajasthan,Pali,25.504,73.2583,578.0,IN-RJ-D447,name_match
+Rajasthan,Phalodi,27.128,72.35,271.0,IN-RJ-D401,well_median_point_in_polygon
+Rajasthan,Pratapgarh,24.0333,74.7,497.0,IN-RJ-D716,name_match
+Rajasthan,Rajsamand,25.2272,73.8631,785.0,IN-RJ-D606,name_match
+Rajasthan,Salumbar,24.1667,73.9853,324.0,IN-RJ-D488,well_median_point_in_polygon
+Rajasthan,Sanchore,24.919,72.0308,253.0,IN-RJ-D461,well_median_point_in_polygon
+Rajasthan,Sawai Madhopur,26.0454,76.3967,433.0,IN-RJ-D441,name_match
+Rajasthan,Shahpura,25.642,75.1153,257.0,IN-RJ-D459,well_median_point_in_polygon
+Rajasthan,Sikar,27.6433,75.0167,875.0,IN-RJ-D392,name_match
+Rajasthan,Sirohi,24.675,72.7592,531.0,IN-RJ-D480,name_match
+Rajasthan,Tonk,26.0583,75.7174,583.0,IN-RJ-D444,name_match
+Rajasthan,Udaipur,24.5467,73.6586,950.0,IN-RJ-D488,name_match
+Tamil Nadu,Ariyalur,11.2128,79.3644,144.0,IN-TN-D022,name_match
+Tamil Nadu,Chengalpattu,12.8417,80.1103,490.0,IN-TN-D046,name_match
+Tamil Nadu,Chennai,13.025,80.2333,364.0,IN-TN-D011,name_match
+Tamil Nadu,Coimbatore,10.9833,76.9922,382.0,IN-TN-D020,name_match
+Tamil Nadu,Cuddalore,11.5375,79.5914,362.0,IN-TN-D034,name_match
+Tamil Nadu,Dharmapuri,12.1236,78.2917,356.0,IN-TN-D014,name_match
+Tamil Nadu,Dindigul,10.4333,77.9708,402.0,IN-TN-D027,name_match
+Tamil Nadu,Erode,11.45,77.5583,827.0,IN-TN-D016,name_match
+Tamil Nadu,Kallakurichi,11.7361,78.9667,347.0,IN-TN-D039,name_match
+Tamil Nadu,Kancheepuram,12.8347,79.8333,141.0,IN-TN-D045,name_match
+Tamil Nadu,Kanniyakumari,8.24861,77.3583,276.0,IN-TN-D032,well_median_point_in_polygon
+Tamil Nadu,Karur,10.8667,78.1333,203.0,IN-TN-D025,name_match
+Tamil Nadu,Krishnagiri,12.525,78.2083,244.0,IN-TN-D012,name_match
+Tamil Nadu,Madurai,9.94139,78.1528,279.0,IN-TN-D028,name_match
+Tamil Nadu,Mayiladuthurai,11.0944,79.6556,50.0,IN-TN-D038,well_median_point_in_polygon
+Tamil Nadu,Nagapattinam,10.6833,79.8292,96.0,IN-TN-D038,name_match
+Tamil Nadu,Namakkal,11.3833,78.1417,563.0,IN-TN-D018,name_match
+Tamil Nadu,Perambalur,11.2333,78.8461,194.0,IN-TN-D019,name_match
+Tamil Nadu,Pudukkottai,10.3861,78.9667,433.0,IN-TN-D035,name_match
+Tamil Nadu,Ramanathapuram,9.36667,78.7833,300.0,IN-TN-D037,name_match
+Tamil Nadu,Ranipet,12.9083,79.3583,217.0,IN-TN-D043,name_match
+Tamil Nadu,Salem,11.5917,78.1083,496.0,IN-TN-D015,name_match
+Tamil Nadu,Sivaganga,9.95,78.6,242.0,IN-TN-D036,name_match
+Tamil Nadu,Tenkasi,9.08333,77.4083,197.0,IN-TN-D040,name_match
+Tamil Nadu,Thanjavur,10.7347,79.1778,169.0,IN-TN-D024,name_match
+Tamil Nadu,The Nilgiris,11.4667,76.6125,108.0,IN-TN-D017,well_median_point_in_polygon
+Tamil Nadu,Theni,9.99167,77.45,208.0,IN-TN-D029,name_match
+Tamil Nadu,Thiruvallur,13.2014,80.0969,470.0,IN-TN-D010,name_match
+Tamil Nadu,Thiruvarur,10.6833,79.4708,73.0,IN-TN-D026,name_match
+Tamil Nadu,Thoothukkudi,8.93056,77.96416500000001,490.0,IN-TN-D031,name_match
+Tamil Nadu,Tiruchirappalli,10.8542,78.6,461.0,IN-TN-D021,name_match
+Tamil Nadu,Tirunelveli,8.683888,77.6403,333.0,IN-TN-D041,name_match
+Tamil Nadu,Tirupathur,12.5778,78.625,231.0,IN-TN-D044,name_match
+Tamil Nadu,Tiruppur,11.0028,77.3844,693.0,IN-TN-D023,name_match
+Tamil Nadu,Tiruvannamalai,12.4611,79.1333,319.0,IN-TN-D013,name_match
+Tamil Nadu,Vellore,12.9417,78.98,129.0,IN-TN-D042,name_match
+Tamil Nadu,Viluppuram,12.2047,79.5625,285.0,IN-TN-D033,name_match
+Tamil Nadu,Virudhunagar,9.5,77.7917,236.0,IN-TN-D030,name_match
+Telangana,Adilabad,19.4225,78.51345,442.0,IN-TG-D155,name_match
+Telangana,Bhadradri Kothagudem,17.64789,80.85285,456.0,IN-TG-D204,name_match
+Telangana,Hanumakonda,18.06827,79.59052,168.0,IN-TG-D183,well_median_point_in_polygon
+Telangana,Hyderabad,17.38861,78.47222,166.0,IN-TG-D156,name_match
+Telangana,Jagitial,18.79953,78.95806,249.0,IN-TG-D157,well_median_point_in_polygon
+Telangana,Jangaon,17.76787,79.3528,182.0,IN-TG-D158,name_match
+Telangana,Jayashankar Bhupalapally,18.62548,79.91667,205.0,IN-TG-D262,name_match
+Telangana,Jogulamba Gadwal,16.075,77.8112,171.0,IN-TG-D160,name_match
+Telangana,Kamareddy,18.32064,77.93573,406.0,IN-TG-D161,name_match
+Telangana,Karimnagar,18.31227,79.2,177.0,IN-TG-D162,name_match
+Telangana,Khammam,17.20084,80.42633,409.0,IN-TG-D163,name_match
+Telangana,Kumuram Bheem Asifabad,19.36723945,79.41472,228.0,IN-TG-D164,well_median_point_in_polygon
+Telangana,Mahabubabad,17.575,79.97961,241.0,IN-TG-D165,name_match
+Telangana,Mahabubnagar,16.6317,77.8852,117.0,IN-TG-D166,name_match
+Telangana,Mancherial,19.0043,79.3039,402.0,IN-TG-D167,name_match
+Telangana,Medak,18.02143,78.38889,195.0,IN-TG-D168,name_match
+Telangana,Medchal Malkajgiri,17.47826,78.54667,227.0,IN-TG-D169,name_match
+Telangana,Mulugu,18.25158,80.31281,410.0,IN-TG-D159,name_match
+Telangana,Nagarkurnool,16.3331,78.4,155.0,IN-TG-D170,name_match
+Telangana,Nalgonda,16.87457,79.35702,597.0,IN-TG-D171,name_match
+Telangana,Narayanpet,16.73333,77.6564,132.0,IN-TG-D263,name_match
+Telangana,Nirmal,19.1,78.258331665,404.0,IN-TG-D172,name_match
+Telangana,Nizamabad,18.7,78.09233,283.0,IN-TG-D173,name_match
+Telangana,Peddapalli,18.65212,79.5,229.0,IN-TG-D174,name_match
+Telangana,Rajanna Sircilla,18.31528,78.71383,97.0,IN-TG-D175,name_match
+Telangana,Ranga Reddy,17.32545,78.33004,424.0,IN-TG-D176,name_match
+Telangana,Sangareddy,17.7261,77.8497,251.0,IN-TG-D177,name_match
+Telangana,Siddipet,17.9684,78.92806,255.0,IN-TG-D178,name_match
+Telangana,Suryapet,17.05295,79.74111,342.0,IN-TG-D179,name_match
+Telangana,Vikarabad,17.28894,77.70746,580.0,IN-TG-D180,name_match
+Telangana,Wanaparthy,16.2347,78.0814,165.0,IN-TG-D181,name_match
+Telangana,Warangal,17.92375,79.78305,159.0,IN-TG-D182,well_median_point_in_polygon
+Telangana,Yadadri Bhuvanagiri,17.51111,78.91128,335.0,IN-TG-D184,name_match
+Tripura,Dhalai,23.99917,91.85528,158.0,IN-TR-D317,name_match
+Tripura,Gomati,23.51361,91.525,149.0,IN-TR-D319,name_match
+Tripura,Khowai,23.91667,91.61611,113.0,IN-TR-D337,name_match
+Tripura,North Tripura,24.24167,92.20556,224.0,IN-TR-D316,name_match
+Tripura,Sepahijala,23.58333,91.29167,166.0,IN-TR-D318,well_median_point_in_polygon
+Tripura,South Tripura,23.116500000000002,91.5701,220.0,IN-TR-D339,name_match
+Tripura,Unakoti,24.16364,92.02833,137.0,IN-TR-D340,well_median_point_in_polygon
+Tripura,West Tripura,23.875,91.39917,137.0,IN-TR-D338,name_match
+Uttar Pradesh,Agra,27.02361,77.85,378.0,IN-UP-D417,name_match
+Uttar Pradesh,Aligarh,27.946389500000002,77.9875,420.0,IN-UP-D396,name_match
+Uttar Pradesh,Ambedkar Nagar,26.45,82.59,244.0,IN-UP-D449,name_match
+Uttar Pradesh,Amethi,26.30556,81.66528,848.0,IN-UP-D594,name_match
+Uttar Pradesh,Amroha,28.83556,78.29417,108.0,IN-UP-D372,name_match
+Uttar Pradesh,Auraiya,26.6970835,79.51667,334.0,IN-UP-D435,name_match
+Uttar Pradesh,Ayodhya,26.68472,82.045,319.0,IN-UP-D438,name_match
+Uttar Pradesh,Azamgarh,26.01667,83.06389,636.0,IN-UP-D452,name_match
+Uttar Pradesh,Baghpat,28.95139,77.275,75.0,IN-UP-D696,name_match
+Uttar Pradesh,Bahraich,27.71944,81.51111,542.0,IN-UP-D389,name_match
+Uttar Pradesh,Ballia,25.825,84.033333,623.0,IN-UP-D457,name_match
+Uttar Pradesh,Balrampur,27.49583,82.35611,495.0,IN-UP-D713,name_match
+Uttar Pradesh,Banda,25.39306,80.475,493.0,IN-UP-D467,name_match
+Uttar Pradesh,Bara Banki,26.90833,81.35,905.0,IN-UP-D419,name_match
+Uttar Pradesh,Bareilly,28.39167,79.4,381.0,IN-UP-D377,name_match
+Uttar Pradesh,Basti,26.8,82.68333,303.0,IN-UP-D426,name_match
+Uttar Pradesh,Bhadohi,25.33333,82.425,167.0,IN-UP-D483,name_match
+Uttar Pradesh,Bijnor,29.395,78.43819500000001,318.0,IN-UP-D688,name_match
+Uttar Pradesh,Budaun,28.04167,79.07917,298.0,IN-UP-D387,name_match
+Uttar Pradesh,Bulandshahr,28.44167,78.03333,266.0,IN-UP-D379,name_match
+Uttar Pradesh,Chandauli,25.27667,83.22833,302.0,IN-UP-D482,name_match
+Uttar Pradesh,Chitrakoot,25.22833,81.053333,357.0,IN-UP-D481,name_match
+Uttar Pradesh,Deoria,26.52917,83.8,373.0,IN-UP-D442,name_match
+Uttar Pradesh,Etah,27.50972,78.67778,188.0,IN-UP-D406,name_match
+Uttar Pradesh,Etawah,26.75,79.09028,219.0,IN-UP-D432,name_match
+Uttar Pradesh,Farrukhabad,27.48333,79.43333,128.0,IN-UP-D408,name_match
+Uttar Pradesh,Fatehpur,25.95,80.73333,573.0,IN-UP-D456,name_match
+Uttar Pradesh,Firozabad,27.22222,78.60833,137.0,IN-UP-D412,name_match
+Uttar Pradesh,Gautam Buddha Nagar,28.33333,77.55833,129.0,IN-UP-D380,name_match
+Uttar Pradesh,Ghaziabad,28.77,77.48333,94.0,IN-UP-D595,name_match
+Uttar Pradesh,Ghazipur,25.57917,83.575,653.0,IN-UP-D468,name_match
+Uttar Pradesh,Gonda,27.05,81.97833,361.0,IN-UP-D418,name_match
+Uttar Pradesh,Gorakhpur,26.6125,83.38333,255.0,IN-UP-D427,name_match
+Uttar Pradesh,Hamirpur,25.75611,79.97667,399.0,IN-UP-D714,name_match
+Uttar Pradesh,Hapur,28.72333,77.9,155.0,IN-UP-D374,name_match
+Uttar Pradesh,Hardoi,27.32778,80.275,740.0,IN-UP-D407,name_match
+Uttar Pradesh,Hathras,27.62972,78.175,221.0,IN-UP-D404,name_match
+Uttar Pradesh,Jalaun,26.12167,79.37333,783.0,IN-UP-D451,name_match
+Uttar Pradesh,Jaunpur,25.738889,82.50833,825.0,IN-UP-D458,name_match
+Uttar Pradesh,Jhansi,25.47,78.95,546.0,IN-UP-D464,name_match
+Uttar Pradesh,Kannauj,26.99889,79.71667,170.0,IN-UP-D423,name_match
+Uttar Pradesh,Kanpur Dehat,26.3708315,79.90333,276.0,IN-UP-D439,name_match
+Uttar Pradesh,Kanpur Nagar,26.425,80.23333,447.0,IN-UP-D434,name_match
+Uttar Pradesh,Kasganj,27.70972,78.86667,191.0,IN-UP-D397,name_match
+Uttar Pradesh,Kaushambi,25.48749,81.40278,297.0,IN-UP-D469,name_match
+Uttar Pradesh,Kheri,27.95972,80.64944,401.0,IN-UP-D381,name_match
+Uttar Pradesh,Kushinagar,26.88333,83.9125,346.0,IN-UP-D422,name_match
+Uttar Pradesh,Lalitpur,24.67917,78.48,422.0,IN-UP-D491,name_match
+Uttar Pradesh,Lucknow,26.84167,80.925,943.0,IN-UP-D424,name_match
+Uttar Pradesh,Mahoba,25.31667,79.6375,266.0,IN-UP-D607,name_match
+Uttar Pradesh,Mahrajganj,27.14722,83.60139,254.0,IN-UP-D416,name_match
+Uttar Pradesh,Mainpuri,27.20417,79.09,227.0,IN-UP-D415,name_match
+Uttar Pradesh,Mathura,27.57167,77.56833,463.0,IN-UP-D398,name_match
+Uttar Pradesh,Mau,26.11667,83.54167,266.0,IN-UP-D455,name_match
+Uttar Pradesh,Meerut,28.96167,77.80833,251.0,IN-UP-D697,name_match
+Uttar Pradesh,Mirzapur,25.02083,82.61389,419.0,IN-UP-D490,name_match
+Uttar Pradesh,Moradabad,29.1,78.78056,214.0,IN-UP-D698,name_match
+Uttar Pradesh,Muzaffarnagar,29.46806,77.73333,271.0,IN-UP-D689,name_match
+Uttar Pradesh,Pilibhit,28.61667,79.88667,274.0,IN-UP-D378,name_match
+Uttar Pradesh,Pratapgarh,25.84639,81.7875,819.0,IN-UP-D717,name_match
+Uttar Pradesh,Prayagraj,25.27556,81.96667,993.0,IN-UP-D472,name_match
+Uttar Pradesh,Rae Bareli,26.27083,81.26583,940.0,IN-UP-D450,name_match
+Uttar Pradesh,Rampur,28.840279000000002,79.086685,132.0,IN-UP-D700,name_match
+Uttar Pradesh,Saharanpur,30.09861,77.62305549999999,320.0,IN-UP-D674,name_match
+Uttar Pradesh,Sambhal,28.39917,78.57057499999999,134.0,IN-UP-D597,name_match
+Uttar Pradesh,Sant Kabir Nagar,26.78333,83.03111,162.0,IN-UP-D428,name_match
+Uttar Pradesh,Shahjahanpur,27.96667,79.93,182.0,IN-UP-D391,name_match
+Uttar Pradesh,Shamli,29.58667,77.21333,64.0,IN-UP-D703,name_match
+Uttar Pradesh,Shrawasti,27.69722,81.93194,341.0,IN-UP-D400,name_match
+Uttar Pradesh,Siddharthnagar,27.2777,82.895,361.0,IN-UP-D414,name_match
+Uttar Pradesh,Sitapur,27.5,80.89583,633.0,IN-UP-D402,name_match
+Uttar Pradesh,Sonbhadra,24.2075,83.02778,504.0,IN-UP-D503,name_match
+Uttar Pradesh,Sultanpur,26.25833,82.13167,686.0,IN-UP-D446,name_match
+Uttar Pradesh,Unnao,26.55556,80.61458400000001,968.0,IN-UP-D431,name_match
+Uttar Pradesh,Varanasi,25.395,82.93611,352.0,IN-UP-D477,name_match
+Uttarakhand,Almora,29.65338,79.52808999999999,12.0,IN-UT-D685,name_match
+Uttarakhand,Bageshwar,29.878120000000003,79.77167,8.0,IN-UT-D678,name_match
+Uttarakhand,Chamoli,30.39734,79.43619,17.0,IN-UT-D658,name_match
+Uttarakhand,Champawat,29.06583,80.08611,69.0,IN-UT-D693,name_match
+Uttarakhand,Dehradun,30.36125,77.86333,806.0,IN-UT-D659,name_match
+Uttarakhand,Haridwar,29.845,77.93778,601.0,IN-UT-D679,name_match
+Uttarakhand,Nainital,29.31972,79.28694,264.0,IN-UT-D691,name_match
+Uttarakhand,Pauri Garhwal,29.811075000000002,78.589355,48.0,IN-UT-D680,name_match
+Uttarakhand,Pithoragarh,29.71515,80.19309,16.0,IN-UT-D668,name_match
+Uttarakhand,Rudra Prayag,30.38099,79.04478,7.0,IN-UT-D667,name_match
+Uttarakhand,Tehri Garhwal,30.46179,78.39339,23.0,IN-UT-D664,name_match
+Uttarakhand,Udam Singh Nagar,29.05861,79.31,845.0,IN-UT-D694,well_median_point_in_polygon
+Uttarakhand,Uttar Kashi,30.73972,78.34944,108.0,IN-UT-D652,name_match
+West Bengal,Alipurduar,26.580150000000003,89.52973499999999,334.0,IN-WB-D599,name_match
+West Bengal,Bankura,23.1994,87.22028,2600.0,IN-WB-D545,name_match
+West Bengal,Birbhum,23.94389,87.62,2126.0,IN-WB-D510,name_match
+West Bengal,Cooch Behar,26.328,89.3411,567.0,IN-WB-D603,name_match
+West Bengal,Dakshin Dinajpur,25.3119,88.6328,198.0,IN-WB-D474,name_match
+West Bengal,Darjeeling,26.63131,88.27596,586.0,IN-WB-D420,name_match
+West Bengal,Hooghly,23.02111,88.36456,336.0,IN-WB-D556,name_match
+West Bengal,Howrah,22.583039999999997,88.109,280.0,IN-WB-D568,name_match
+West Bengal,Jalpaiguri,26.59361,88.7265,705.0,IN-WB-D425,name_match
+West Bengal,Jhargram,22.47172,86.899,326.0,IN-WB-D240,name_match
+West Bengal,Kolkata,22.47218,88.31218,50.0,IN-WB-D570,name_match
+West Bengal,Malda,25.0874,88.0739,636.0,IN-WB-D475,name_match
+West Bengal,Murshidabad,24.24872,88.27497,423.0,IN-WB-D502,name_match
+West Bengal,Nadia,23.41344,88.4848,289.0,IN-WB-D524,name_match
+West Bengal,North 24 Parganas,22.69906,88.44764,137.0,IN-WB-D554,name_match
+West Bengal,Paschim Bardhaman,23.67962,87.11218,1073.0,IN-WB-D600,name_match
+West Bengal,Paschim Medinipur,22.46824,87.3278,452.0,IN-WB-D206,name_match
+West Bengal,Purba Bardhaman,23.20835,88.0075,418.0,IN-WB-D536,name_match
+West Bengal,Purba Medinipur,22.42065,87.87558,39.0,IN-WB-D212,name_match
+West Bengal,Purulia,23.30823,86.52056,1432.0,IN-WB-D542,name_match
+West Bengal,South 24 Parganas,22.30206,88.20361,144.0,IN-WB-D185,name_match
+West Bengal,Uttar Dinajpur,25.7491,88.18593,161.0,IN-WB-D604,name_match
