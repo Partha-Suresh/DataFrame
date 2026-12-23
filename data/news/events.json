@@ -1,6 +1,278 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-23",
   "events": [
+    {
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "city": "Visakhapatnam",
+      "project_name": "Google hyperscale data centre / Vizag Hyperscale Data Center Park (Simhachalam land)",
+      "event_type": "land",
+      "stage": "other",
+      "impact": 0,
+      "confidence": 0.6,
+      "published_at": "2026-12-21",
+      "title": "AP High Court posts PIL against Google data centre for final hearing on January 21",
+      "summary": "A PIL alleges improper allotment of temple land to an SPV, a missing EIA undertaking, proximity to Kambalakonda Reserve Forest, and power and water concerns. The court declined an urgent hearing and listed the case for 21 January 2027.",
+      "source_urls": [
+        "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-high-court-posts-google-data-centre-pil-for-final-hearing-on-january-21/article71841119.ece",
+        "https://www.thehindu.com/news/national/andhra-pradesh/hc-to-hear-final-arguments-on-kambalakonda-data-centre-pil-on-december-21/article71838104.ece"
+      ],
+      "event_id": "19c95a4d9db28821db27"
+    },
+    {
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "city": "Thane",
+      "project_name": "Amazon 422 MW Thane (Balkum-Majiwada) data centre",
+      "event_type": "water",
+      "stage": "delayed",
+      "impact": -1,
+      "confidence": 0.75,
+      "published_at": "2026-12-20",
+      "title": "Amazon's 422 MW Thane data centre held pending expert committee amid water backlash",
+      "summary": "An FT report, summarised by TNW, says Maharashtra will withhold final clearance for the Amazon and Lodha data centre projects until the Kakodkar expert committee reports. Thane residents oppose the 422 MW site over water stress. Amazon says the site uses closed-loop cooling.",
+      "source_urls": [
+        "https://thenextweb.com/news/india-data-centres-water-backlash-amazon-thane"
+      ],
+      "event_id": "3ad3a469965361721efc"
+    },
+    {
+      "state_id": "IN-GJ",
+      "state_name": "Gujarat",
+      "city": "Jamnagar",
+      "project_name": "Reliance AI data centre SEZ, Navagam",
+      "event_type": "policy",
+      "stage": "approved",
+      "impact": 1,
+      "confidence": 0.75,
+      "published_at": "2026-12-19",
+      "title": "Centre notifies SEZ for Reliance's proposed ₹17,500 crore AI data centre in Jamnagar",
+      "summary": "UNI reported, citing Commerce Ministry records, that the Centre notified a special economic zone of about 85 hectares at Navagam, Jamnagar, for Reliance's proposed ₹17,500 crore AI data centre. The project is still described as proposed.",
+      "source_urls": [
+        "https://aicassindra.com/research/2026/12/20/india-powergrid-manesar-sovereign-cloud-jamnagar-ai-sez.html",
+        "https://fourweekmba.com/ai-reliance-gets-sez-for-17500-crore-jamnagar-ai-data-centre",
+        "https://www.uniindia.com/business-economy/admin-reliance-sez-jamnagar/283107"
+      ],
+      "event_id": "891d47e68cd4db60c8c3"
+    },
+    {
+      "state_id": "IN-MP",
+      "state_name": "Madhya Pradesh",
+      "city": "Jabalpur",
+      "project_name": "Jabalpur 500 MW data centre (MPIDC industrial belt)",
+      "event_type": "investment",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.4,
+      "published_at": "2026-12-19",
+      "title": "MP CM announces planned 500 MW data centre in Jabalpur industrial belt",
+      "summary": "The Chief Minister said a 500 MW data centre with about ₹10,000 crore investment is planned in a 2,500-acre MPIDC industrial belt in Jabalpur under the proposed Jabalpur-Bhopal-Indore corridor.",
+      "source_urls": [
+        "https://www.freepressjournal.in/bhopal/cm-mohan-yadav-announces-20000-crore-investment-in-jabalpur-2500-acre-industrial-belt-planned-to-boost-mahakoshal-economy"
+      ],
+      "event_id": "480a1c2bacb05a191bd5"
+    },
+    {
+      "state_id": "IN-HR",
+      "state_name": "Haryana",
+      "city": "Manesar",
+      "project_name": "POWERGRID Data Centre Manesar (PowerTel)",
+      "event_type": "facility",
+      "stage": "operational",
+      "impact": 1,
+      "confidence": 0.95,
+      "published_at": "2026-12-18",
+      "title": "POWERGRID inaugurates 14 MW government-owned commercial data centre at Manesar",
+      "summary": "Union Power Minister inaugurated a 14 MW Tier III sovereign data centre in Manesar (about ₹440 crore, 1.1 acres), starting with 250 racks and expandable to 1,000. It is built by PowerTel and owned and operated by POWERGRID.",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/industry/energy/power/power-grid-opens-440-crore-data-centre/articleshow/136862455.cms",
+        "https://energy.economictimes.indiatimes.com/news/power/power-grid-inaugurates-440-crore-data-centre-in-haryana-starts-with-250-racks/136850317",
+        "https://www.livemint.com/industry/infrastructure/inside-powergrid-s-440-crore-data-centre-why-the-14-mw-facility-matters-for-india-s-digital-infra-push-explained-11797689341540.html",
+        "https://www.newsbytesapp.com/news/science/india-s-largest-government-owned-data-center-opens-in-haryana/story",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351409",
+        "https://www.thehindubusinessline.com/companies/power-minister-inaugurates-indias-largest-single-site-govt-owned-data-centre/article71831666.ece"
+      ],
+      "event_id": "f8c4a78ecd9e44eba62a"
+    },
+    {
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "city": "Navi Mumbai",
+      "project_name": "Ghansoli data centre projects NMI01/NMI03/NMI06",
+      "event_type": "facility",
+      "stage": "under_construction",
+      "impact": 1,
+      "confidence": 0.7,
+      "published_at": "2026-12-18",
+      "title": "₹571 crore cable order for three data centre projects (190 MW) at Ghansoli, Navi Mumbai",
+      "summary": "Diamond Power received a letter of award from Cemindia Projects to supply about 2,200 km of HT/LT cables for the NMI01 (30 MW), NMI03 (80 MW) and NMI06 (80 MW) data centre projects at Ghansoli. Supplies run from January to August 2027 under EPC contracts.",
+      "source_urls": [
+        "https://www.cnbctv18.com/market/stocks/diamond-power-infrastructure-share-price-bags-rs-571-crore-order-to-supply-cables-for-data-centre-projects-20057204.htm",
+        "https://www.freepressjournal.in/business/diamond-power-infrastructure-bags-57055-crore-order-navi-mumbai-data-centre-projects-to-get-2200-km-of-power-cables"
+      ],
+      "event_id": "b3a44cf3bf2259a80ecc"
+    },
+    {
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "city": "Chennai",
+      "project_name": "PowerTel Chennai data centre",
+      "event_type": "facility",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.45,
+      "published_at": "2026-12-18",
+      "title": "PowerTel plans next data centre in Chennai",
+      "summary": "The PIB release says PowerTel, POWERGRID's wholly owned subsidiary, has an upcoming data centre facility in Chennai. No capacity or timeline was disclosed.",
+      "source_urls": [
+        "https://www.cnbctv18.com/technology/indias-largest-government-owned-data-centre-opens-in-haryana-chennai-facility-next-20057183.htm",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351409"
+      ],
+      "event_id": "2315e4fc14dc414f480c"
+    },
+    {
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "city": "Anakapalli",
+      "project_name": "Aero Grid Data Network / Data Dynamics data centre",
+      "event_type": "investment",
+      "stage": "approved",
+      "impact": 1,
+      "confidence": 0.7,
+      "published_at": "2026-12-18",
+      "title": "AP SIPB approves ₹1.03 lakh crore data centre proposal in Anakapalli",
+      "summary": "The Andhra Pradesh State Investment Promotion Board approved Aero Grid Data Network/Data Dynamics' ₹1,03,018 crore data centre project in Anakapalli district (3,120 jobs) among 19 proposals worth ₹1.2 lakh crore.",
+      "source_urls": [
+        "https://thesouthfirst.com/andhrapradesh/andhra-investment-promotion-board-approves-19-projects-naidu-orders-continuous-monitoring",
+        "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+        "https://www.moneycontrol.com/news/india/investments/andhra-pradesh-sipb-approves-19-projects-worth-rs-1-2-lakh-crore-to-generate-7-926-jobs-14107263.html",
+        "https://www.thehansindia.com/news/cities/amaravati/ap-sipb-gives-nod-for-rs-12l-cr-investments-1153137",
+        "https://www.thehindubusinessline.com/news/national/ap-sipb-clears-investment-proposals-worth-120-lakh-crore/article71830813.ece"
+      ],
+      "event_id": "0e9a7503a95278e4f10c"
+    },
+    {
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "city": "Bhogapuram",
+      "project_name": "Reliance hyperscale data centre, Vizianagaram district",
+      "event_type": "land",
+      "stage": "other",
+      "impact": 0,
+      "confidence": 0.6,
+      "published_at": "2026-12-17",
+      "title": "AP High Court declines interim relief against land acquisition for Reliance data centre",
+      "summary": "The High Court refused interim relief to farmers and realtors challenging land acquisition (about 853 acres earmarked) at Polipalli and Bhogapuram for a Reliance hyperscale data centre. The final hearing will follow the government's counter-affidavit.",
+      "source_urls": [
+        "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/17/andhra-pradesh-hc-declines-interim-relief-to-farmers-challenging-reliance-data-centre-land-acquisition"
+      ],
+      "event_id": "fa6fb096c26493056192"
+    },
+    {
+      "state_id": "IN-AP",
+      "state_name": "Andhra Pradesh",
+      "city": "Visakhapatnam",
+      "project_name": "Visakhapatnam Economic Region IT and data centre parks",
+      "event_type": "land",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.45,
+      "published_at": "2026-12-17",
+      "title": "AP roadmap positions Visakhapatnam as data centre hub with Kapuluppada and Anandapuram parks",
+      "summary": "Minister Nara Lokesh reviewed a plan for the Visakhapatnam region that includes a 500-acre IT and data centre park at Kapuluppada and a 300-acre hub at Anandapuram, alongside Google's AI hub at Tarluvada.",
+      "source_urls": [
+        "https://www.deccanchronicle.com/southern-states/andhra-pradesh/visakhapatnam-targets-2-million-jobs-85-lakh-crore-investments-by-2032-2015043"
+      ],
+      "event_id": "46aeace12d30bf595898"
+    },
+    {
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "city": "Chennai",
+      "project_name": "Princeton Digital Group campus at Origins by Mahindra",
+      "event_type": "land",
+      "stage": "approved",
+      "impact": 1,
+      "confidence": 0.7,
+      "published_at": "2026-12-16",
+      "title": "Mahindra JV leases additional 41.32 acres to Princeton Digital Group in Chennai",
+      "summary": "Mahindra Industrial Park Chennai leased another 41.32 acres at Origins by Mahindra to PDG, taking its footprint above 51 acres to support data centre expansion in Chennai.",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/mahindra-lifespace-leases-41-acre-chennai-land-parcel-to-princeton-digital-group/articleshow/136792276.cms",
+        "https://scanx.trade/stock-market-news/companies/mahindra-lifespaces-jv-leases-41-32-acres-princeton-digital-group/58965237"
+      ],
+      "event_id": "37aa6ceccdb9a05e6905"
+    },
+    {
+      "state_id": "IN-TG",
+      "state_name": "Telangana",
+      "city": "Statewide (unspecified)",
+      "project_name": "OpenAI AI compute and data centre investment roadmap",
+      "event_type": "investment",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.4,
+      "published_at": "2026-12-14",
+      "title": "OpenAI and Telangana to draw up AI compute and data centre investment roadmap",
+      "summary": "After meeting the Chief Minister, an OpenAI delegation agreed to work on an investment roadmap for AI computing and data centre infrastructure in Telangana. Agreements are to be finalised at Davos in January 2027.",
+      "source_urls": [
+        "https://analyticsindiamag.com/ai-news/openai-plans-ai-computing-data-centre-investment-roadmap-for-telangana",
+        "https://timesofindia.indiatimes.com/technology/aiq/openai-eyes-telangana-investments-in-ai-computing-data-centres-davos-meeting-planned/articleshow/136714933.cms"
+      ],
+      "event_id": "c9dcee684f0850d41d1c"
+    },
+    {
+      "state_id": "IN-TN",
+      "state_name": "Tamil Nadu",
+      "city": "Chennai",
+      "project_name": "LTN Compute (L&T Vyoma) Chennai AI data centre",
+      "event_type": "investment",
+      "stage": "other",
+      "impact": 1,
+      "confidence": 0.6,
+      "published_at": "2026-12-14",
+      "title": "Nvidia takes 14% stake in L&T's LTN Compute, which runs a Chennai AI data centre campus",
+      "summary": "Nvidia invested ₹218.6 crore for a 14% stake in LTN Compute, which builds and operates AI data centres, including its Chennai campus that hosts NVIDIA B300 GPU deployments.",
+      "source_urls": [
+        "https://www.livemint.com/companies/news/nvidia-buys-stake-l-t-group-ai-data-centre-firm-ltn-compute-vyoma-ai-savills-11797262993072.html"
+      ],
+      "event_id": "0706153dc01e9952891a"
+    },
+    {
+      "state_id": "IN-UP",
+      "state_name": "Uttar Pradesh",
+      "city": "Lucknow",
+      "project_name": "Uttar Pradesh State Data Centre 2.0, Nadarganj",
+      "event_type": "facility",
+      "stage": "approved",
+      "impact": 1,
+      "confidence": 0.8,
+      "published_at": "2026-12-13",
+      "title": "UP Cabinet approves ₹512.51 crore state data centre at Nadarganj, Lucknow",
+      "summary": "The state cabinet approved construction, operation and maintenance of phase one of the UP State Data Centre at Nadarganj (₹512.51 crore, 2.6 acres) with UPDESCO as nodal agency, to be completed within 24 months.",
+      "source_urls": [
+        "https://peepalsglobal.com/business/article/upsdc-2-0-up-state-data-centre-lucknow-rs-512-crore-6-88-mw-ai-gpu-2026-12-13",
+        "https://www.hindustantimes.com/cities/patna-news/uttar-pradesh-cabinet-approves-cm-kamal-yojana-data-centre-in-lucknow-101797107081395.html"
+      ],
+      "event_id": "c83ecd9ae1d1fd8f85d0"
+    },
+    {
+      "state_id": "IN-MH",
+      "state_name": "Maharashtra",
+      "city": "Pen",
+      "project_name": "Raigad-Pen Growth Centre / treated water supply model for data centres",
+      "event_type": "water",
+      "stage": "proposed",
+      "impact": 1,
+      "confidence": 0.55,
+      "published_at": "2026-12-13",
+      "title": "Maharashtra outlines treated-water and green-power model for data centres at Raigad-Pen Growth Centre launch",
+      "summary": "At the foundation-stone event for the Raigad-Pen Growth Centre, the Chief Minister said the state had devised a commercial model to supply 1,000 MLD of treated municipal water to data centres and had finalised round-the-clock green power plans. The growth centre has 10 MLD of water and 500 MW of power provided.",
+      "source_urls": [
+        "https://www.thehindu.com/news/national/maharashtra/raigad-pen-growth-centre-to-be-indias-first-plug-and-play-ppp-city-fadnavis/article71811501.ece"
+      ],
+      "event_id": "0bb06edfc1bb8992f4b0"
+    },
     {
       "state_id": "IN-TG",
       "state_name": "Telangana",
