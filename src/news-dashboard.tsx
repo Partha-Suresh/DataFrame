@@ -122,7 +122,7 @@ function Movement({ value }: { value: number | null }) {
 function ScoreComparison({ rows, profile }: { rows: StateRow[]; profile: Profile }) {
   const leaders = [...rows].sort((a, b) => baseRank(a, profile) - baseRank(b, profile)).slice(0, 10);
   return <div className="nd-score-chart" role="img" aria-label="Original and news integrated TOPSIS scores for the top ten original states">
-    {leaders.map(row => <div className="nd-score-row" key={row.id}>
+    {leaders.map(row => <div className="nd-score-row" key={row.id} data-state-id={row.id}>
       <div className="nd-score-label"><span>{row.name}</span><strong>{score(baseScore(row, profile))}<span className="nd-split"> / </span>{newsScore(row, profile) === null ? '—' : score(newsScore(row, profile)!)}</strong></div>
       <div className="nd-score-bars">
         <div className="nd-score-track"><div className="nd-score-fill original" style={{ width: `${baseScore(row, profile) * 100}%` }} /></div>
@@ -143,7 +143,7 @@ function RankMovement({ rows, profile }: { rows: StateRow[]; profile: Profile })
       const updated = newsRank(row, profile)!;
       const left = ((Math.min(original, updated) - 1) / 25) * 100;
       const width = (Math.abs(original - updated) / 25) * 100;
-      return <div className="nd-rank-row" key={row.id}>
+      return <div className="nd-rank-row" key={row.id} data-state-id={row.id}>
         <span className="nd-rank-name">{row.name}</span>
         <div className="nd-rank-track">
           <span className="nd-rank-connector" style={{ left: `${left}%`, width: `${width}%` }} />
@@ -160,7 +160,7 @@ function RankMovement({ rows, profile }: { rows: StateRow[]; profile: Profile })
 function EventCard({ event, compact = false }: { event: NewsEvent; compact?: boolean }) {
   const primaryUrl = event.source_urls.map(safeSource).find(Boolean);
   const sources = event.source_urls.map(safeSource).filter((url): url is string => Boolean(url));
-  return <article className={`nd-event ${compact ? 'compact' : ''}`}>
+  return <article className={`nd-event ${compact ? 'compact' : ''}`} data-event-id={event.event_id} data-state-id={event.state_id}>
     <div className="nd-event-top"><span className={`nd-impact ${eventTone(event.impact)}`}>{event.impact > 0 ? 'Positive' : event.impact < 0 ? 'Negative' : 'Neutral'}</span><span>{event.state_name}{event.city ? ` · ${event.city}` : ''}</span><time dateTime={event.published_at}>{formatDate(event.published_at)}</time></div>
     <h4>{primaryUrl ? <a href={primaryUrl} target="_blank" rel="noopener noreferrer">{event.title}</a> : event.title}</h4>
     <p>{event.summary}</p>
@@ -268,10 +268,10 @@ export default function NewsRankingDashboard() {
 
       <section className="nd-section nd-ranking-section" aria-label="State ranking comparison">
         <div className="nd-section-head"><div><p className="nd-section-kicker">All feasible states</p><h2>Ranking comparison</h2><p>Select a state to see its scores and the evidence behind its news momentum.</p></div><label className="nd-search"><span className="sr-only">Search state or region</span><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Search state or region" type="search" /></label></div>
-        <div className="nd-table-wrap"><table className="nd-table"><thead><tr><th>State / region</th><th>Original rank</th><th>Original score</th><th>News rank</th><th>News score</th><th>Movement</th><th>News momentum</th></tr></thead><tbody>{filtered.map(row => <tr key={row.id} className={selected?.id === row.id ? 'selected' : ''} onClick={() => setSelectedId(row.id)}><td><button type="button" onClick={() => setSelectedId(row.id)} aria-label={`Inspect ${row.name}`}><strong>{row.name}</strong><small>{row.region}</small></button></td><td><span className="nd-rank-number">#{baseRank(row, profile)}</span></td><td>{score(baseScore(row, profile))}</td><td>{newsRank(row, profile) === null ? '—' : <span className="nd-rank-number">#{newsRank(row, profile)}</span>}</td><td>{newsScore(row, profile) === null ? '—' : score(newsScore(row, profile)!)}</td><td><Movement value={move(row, profile)} /></td><td>{row.news ? <div className="nd-momentum-cell"><span>{score(number(row.news.news_momentum))}</span><div className="nd-mini-track"><div style={{ width: `${number(row.news.news_momentum) * 100}%` }} /></div></div> : '—'}</td></tr>)}</tbody></table>{filtered.length === 0 && <p className="nd-empty-small">No states match your search.</p>}</div>
+        <div className="nd-table-wrap"><table className="nd-table"><thead><tr><th>State / region</th><th>Original rank</th><th>Original score</th><th>News rank</th><th>News score</th><th>Movement</th><th>News momentum</th></tr></thead><tbody>{filtered.map(row => <tr key={row.id} className={selected?.id === row.id ? 'selected' : ''} onClick={() => setSelectedId(row.id)} data-state-id={row.id}><td><button type="button" onClick={() => setSelectedId(row.id)} aria-label={`Inspect ${row.name}`}><strong>{row.name}</strong><small>{row.region}</small></button></td><td><span className="nd-rank-number">#{baseRank(row, profile)}</span></td><td>{score(baseScore(row, profile))}</td><td>{newsRank(row, profile) === null ? '—' : <span className="nd-rank-number">#{newsRank(row, profile)}</span>}</td><td>{newsScore(row, profile) === null ? '—' : score(newsScore(row, profile)!)}</td><td><Movement value={move(row, profile)} /></td><td>{row.news ? <div className="nd-momentum-cell"><span>{score(number(row.news.news_momentum))}</span><div className="nd-mini-track"><div style={{ width: `${number(row.news.news_momentum) * 100}%` }} /></div></div> : '—'}</td></tr>)}</tbody></table>{filtered.length === 0 && <p className="nd-empty-small">No states match your search.</p>}</div>
       </section>
 
-      {selected && <section className="nd-detail-grid" aria-label={`${selected.name} ranking details`}>
+      {selected && <section className="nd-detail-grid" aria-label={`${selected.name} ranking details`} data-state-id={selected.id}>
         <div className="nd-panel nd-state-panel"><div className="nd-detail-title"><div><p className="nd-section-kicker">State focus · {selected.region}</p><h2>{selected.name}</h2></div><Movement value={selectedMove} /></div><div className="nd-dual-score"><div><span>Original TOPSIS</span><strong>#{baseRank(selected, profile)}</strong><small>{score(baseScore(selected, profile))} score</small></div><div><span>News integrated</span><strong>{selectedScore === null ? '—' : `#${newsRank(selected, profile)}`}</strong><small>{selectedScore === null ? 'No news run' : `${score(selectedScore)} score`}</small></div></div><p className="nd-explanation">{explainMovement(selected, rows, data.events, profile, hasNews)}</p><a className="nd-district-link" href={`#district-siting/${selected.id}`}>Explore {selected.name} by district and latitude →</a><div className="nd-criteria"><h3>Original siting criteria</h3>{criteria.map(([key, label]) => <div className="nd-criterion" key={key}><span>{label}</span><div><i style={{ width: `${number(selected.baseline[key]) * 100}%` }} /></div><strong>{score(number(selected.baseline[key]))}</strong></div>)}</div></div>
         <div className="nd-panel nd-evidence-panel"><div className="nd-panel-head"><div><p className="nd-section-kicker">News evidence and rank context</p><h2>Evidence for {selected.name}</h2></div><span className="nd-count">{selectedEvents.length} events</span></div>{selectedEvents.length ? <div className="nd-event-list">{selectedEvents.map(event => <EventCard event={event} key={event.event_id} compact />)}</div> : <p className="nd-empty-small">No retained news event for this state. Any movement comes from comparisons with other states.</p>}</div>
       </section>}

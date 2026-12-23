@@ -5,6 +5,7 @@ import groundWaterCsvText from '../data/state-ground-water-level-information.csv
 import cubemsSummaryCsvText from '../data/cubems-smart-building-energy-and-iaq-summary.csv?raw';
 import NewsRankingDashboard from './news-dashboard';
 import DistrictSitingDashboard from './district-siting';
+import AskWhy from './ask-why';
 
 type PageId = 'home' | 'data-centers' | 'waterbodies' | 'groundwater' | 'cubems' | 'india-rankings' | 'district-siting';
 
@@ -1519,6 +1520,7 @@ export default function App() {
       {page === 'waterbodies' && <WaterBodiesDashboard />}
       {page === 'groundwater' && <GroundWaterDashboard />}
       {page === 'cubems' && <CubemsDashboard />}
+      <AskWhy />
     </>
   );
 }

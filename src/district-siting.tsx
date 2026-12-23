@@ -189,6 +189,7 @@ function DistrictMap({ data, districts, metric, profile, stateFilter, selectedId
           const id = str(d, 'district_id');
           const dim = stateFilter && str(d, 'state_id') !== stateFilter;
           return <path key={id} d={str(d, 'path')} fill={colorFor(d)} opacity={dim ? 0.28 : 1}
+            data-district-id={id} data-explain-label={`${str(d, 'district_name')}, ${str(d, 'state_name')}: map coloured by ${metric.label} = ${fmt(num(d, key), metric.digits, metric.unit)}`}
             stroke="#14201c" strokeWidth={0.6 * scale} className="ds-district"
             onClick={() => onSelect(id)}
             onMouseMove={event => show(event, `${str(d, 'district_name')}, ${str(d, 'state_name')}`, [
@@ -287,7 +288,8 @@ function LatitudeProfile({ data, districts, metric, profile, selectedId, onSelec
       {pts.map(d => {
         const id = str(d, 'district_id');
         const cx = x(num(d, key)!), cy = y(num(d, 'latitude')!);
-        return <g key={id} onClick={() => onSelect(id)} className="ds-dot-hit"
+        return <g key={id} onClick={() => onSelect(id)} className="ds-dot-hit" data-district-id={id}
+          data-explain-label={`${str(d, 'district_name')}, ${str(d, 'state_name')}: ${metric.label} ${fmt(num(d, key), metric.digits, metric.unit)} at ${num(d, 'latitude')!.toFixed(2)}°N`}
           onMouseMove={event => show(event, `${str(d, 'district_name')}, ${str(d, 'state_id').slice(3)}`, [
             `${metric.label}: ${fmt(num(d, key), metric.digits, metric.unit)}`, `${num(d, 'latitude')!.toFixed(2)}°N`])}>
           <circle cx={cx} cy={cy} r={9} fill="transparent" />
@@ -309,7 +311,7 @@ function DistrictDetail({ d, profile }: { d: District | undefined; profile: Prof
   if (!d) return <div className="nd-panel"><p className="nd-empty-small">Select a district on the map, chart or table.</p></div>;
   const feasible = num(d, 'is_enterprise_feasible') === 1;
   const hyperscale = num(d, 'is_hyperscale_feasible') === 1;
-  return <div className="nd-panel ds-detail">
+  return <div className="nd-panel ds-detail" data-district-id={str(d, 'district_id')}>
     <div className="nd-detail-title">
       <div>
         <p className="nd-section-kicker">{str(d, 'state_name')} · {bandShort(str(d, 'lat_band'))}</p>
@@ -375,7 +377,7 @@ function BandCards({ data, onSelectByName }: { data: Payload; onSelectByName: (n
     {[...data.bands].reverse().map(b => {
       const band = str(b, 'lat_band');
       const tops = str(b, 'top3_balanced').split('; ').filter(Boolean);
-      return <article className="ds-band" key={band}>
+      return <article className="ds-band" key={band} data-lat-band={band}>
         <p className="nd-section-kicker">{bandRange(band)}</p>
         <h3>{bandName(band)}</h3>
         <p className="ds-band-counts"><strong>{num(b, 'enterprise_feasible')}</strong> / {num(b, 'districts')} feasible · <strong>{num(b, 'hyperscale_feasible')}</strong> hyperscale</p>
@@ -543,7 +545,7 @@ function DistrictSitingContent({ data }: { data: Payload }) {
           <thead><tr><th>District / state</th><th>Rank</th><th>Band rank</th><th>Latitude</th><th>TOPSIS</th><th>Hybrid</th><th>PUE proxy</th><th>Free cooling</th><th>Status</th></tr></thead>
           <tbody>{tableRows.slice(0, limit).map(d => {
             const id = str(d, 'district_id');
-            return <tr key={id} className={id === selectedId ? 'selected' : ''} onClick={() => setSelectedId(id)}>
+            return <tr key={id} className={id === selectedId ? 'selected' : ''} onClick={() => setSelectedId(id)} data-district-id={id}>
               <td><button type="button" onClick={() => setSelectedId(id)} aria-label={`Inspect ${str(d, 'district_name')}`}><strong>{str(d, 'district_name')}{num(d, 'is_whitespace') === 1 && <span className="ds-ws">whitespace</span>}</strong><small>{str(d, 'state_name')} · {bandName(str(d, 'lat_band'))}</small></button></td>
               <td>{num(d, `rank_${profile}`) === null ? '—' : <span className="nd-rank-number">#{num(d, `rank_${profile}`)}</span>}</td>
               <td>{num(d, `band_rank_${profile}`) === null ? '—' : `#${num(d, `band_rank_${profile}`)}`}</td>

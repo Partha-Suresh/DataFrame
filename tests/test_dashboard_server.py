@@ -54,6 +54,43 @@ class DashboardServerTests(unittest.TestCase):
             self.assertEqual(response.status, 202)
         self.assertTrue(self.updated.wait(timeout=2))
 
+    def test_explain_endpoint_is_local_only_and_returns_answer(self):
+        original_ask = dashboard.explain_agent.ask
+        seen = {}
+
+        def fake_ask(payload):
+            seen.update(payload)
+            return "Because the grid score is low."
+
+        dashboard.explain_agent.ask = fake_ask
+        try:
+            body = json.dumps({"question": "Why?", "label": "Chennai", "ids": {"districtId": "IN-TN-D011"}}).encode()
+            outside = urllib.request.Request(self.base + "/api/explain", data=body, method="POST",
+                                             headers={"Origin": "http://example.com", "Content-Type": "application/json"})
+            with self.assertRaises(urllib.error.HTTPError) as error:
+                urllib.request.urlopen(outside)
+            self.assertEqual(error.exception.code, 403)
+            error.exception.close()
+            self.assertEqual(seen, {})
+
+            local = urllib.request.Request(self.base + "/api/explain", data=body, method="POST",
+                                           headers={"Origin": "http://127.0.0.1:5173", "Content-Type": "application/json"})
+            with urllib.request.urlopen(local) as response:
+                self.assertEqual(json.load(response), {"answer": "Because the grid score is low."})
+            self.assertEqual(seen["ids"], {"districtId": "IN-TN-D011"})
+        finally:
+            dashboard.explain_agent.ask = original_ask
+
+    def test_explain_prompt_carries_project_data_for_ids(self):
+        import explain_agent
+        prompt = explain_agent.build_prompt({"question": "Why not?", "label": "Gujarat", "ids": {"stateId": "IN-GJ", "evil": "x"}})
+        self.assertIn("QUESTION: Why not?", prompt)
+        self.assertIn('"state_stage1"', prompt)
+        self.assertNotIn("evil", prompt)
+        command = explain_agent.build_command("claude")
+        self.assertEqual(command[command.index("--tools") + 1], "")
+        self.assertIn("--strict-mcp-config", command)
+
 
 if __name__ == "__main__":
     unittest.main()

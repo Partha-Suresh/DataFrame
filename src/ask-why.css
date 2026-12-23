@@ -1,0 +1,28 @@
+/* Ctrl+click "ask why" layer (src/ask-why.tsx). Works over every page theme. */
+.aw-outline{position:fixed;z-index:9998;pointer-events:none;border:2px solid #c8f46f;border-radius:6px;box-shadow:0 0 0 4px #c8f46f2e;transition:all .08s ease-out}
+.aw-hint{position:fixed;left:16px;bottom:16px;z-index:9997;pointer-events:none;background:#0c1311e6;border:1px solid #34503b;color:#a9bcad;font:500 12px Inter,ui-sans-serif,system-ui,sans-serif;padding:7px 11px;border-radius:99px;transition:border-color .15s,color .15s}
+.aw-hint.armed{border-color:#c8f46f;color:#eef2eb}
+.aw-hint kbd{font:700 11px ui-monospace,monospace;background:#1d2e25;border:1px solid #44643d;border-bottom-width:2px;border-radius:4px;padding:1px 5px;color:#e5f7cb}
+.aw-panel{position:fixed;z-index:9999;width:420px;max-width:calc(100vw - 24px);max-height:min(560px,calc(100vh - 24px));display:flex;flex-direction:column;background:#0f1815;border:1px solid #44643d;border-radius:14px;box-shadow:0 24px 60px #000a;color:#e8efe6;font:14px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;padding:14px 16px}
+.aw-head{display:flex;justify-content:space-between;align-items:center;text-transform:uppercase;letter-spacing:.14em;font-size:11px;font-weight:750;color:#9caf9d}
+.aw-close{background:none;border:0;color:#9caf9d;font-size:20px;line-height:1;cursor:pointer;padding:0 2px}
+.aw-close:hover{color:#fff}
+.aw-target{margin:6px 0 10px;font-weight:700;font-size:15px;color:#f4f8ee;overflow-wrap:anywhere}
+.aw-thread{overflow:auto;min-height:0;flex:1}
+.aw-turn{border-top:1px solid #22352c;padding:10px 0}
+.aw-q{margin:0 0 6px;color:#c8f46f;font-weight:700;font-size:13px}
+.aw-answer p{margin:0 0 8px;color:#d3dfd2}
+.aw-answer ul{margin:0 0 8px;padding-left:18px;color:#d3dfd2}
+.aw-answer li{margin:3px 0}
+.aw-answer strong{color:#f4f8ee}
+.aw-loading{margin:0;color:#93a99a;font-style:italic}
+.aw-error{margin:0;color:#ffd2ba;border-left:3px solid #f3a382;padding-left:9px;overflow-wrap:anywhere}
+.aw-quick{display:flex;gap:8px;margin-top:10px}
+.aw-quick button{flex:1;background:#c8f46f;color:#142014;border:1px solid #c8f46f;border-radius:9px;padding:9px;font-weight:800;cursor:pointer}
+.aw-quick button+button{background:transparent;color:#c8f46f}
+.aw-quick button:disabled,.aw-form button:disabled{opacity:.45;cursor:not-allowed}
+.aw-form{display:flex;gap:8px;margin-top:8px}
+.aw-form input{flex:1;min-width:0;background:#19271f;border:1px solid #415b43;border-radius:9px;color:#eef4e9;padding:9px 11px;font:inherit;outline:none}
+.aw-form input:focus{border-color:#c8f46f}
+.aw-form button{background:#1d2e25;border:1px solid #44643d;color:#e5f7cb;border-radius:9px;padding:0 14px;font-weight:700;cursor:pointer}
+.aw-foot{display:block;margin-top:8px;color:#7f9585;font-size:11px}
