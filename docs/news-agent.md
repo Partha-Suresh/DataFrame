@@ -9,18 +9,18 @@ The workflow requires three GitHub Actions repository secrets: `OPENAI_API_KEY`,
 
 ## Run manually on your computer
 
-Use `scripts/run_news_agent.py`. It launches your installed Codex CLI as a subprocess, configures only the Tavily and GNews MCP servers for that invocation, passes a read-only prompt, then runs the same validation and ranking processor as GitHub Actions. It does not edit your personal Codex MCP configuration. It uses your existing local Codex login, so `OPENAI_API_KEY` is optional locally.
+Use `scripts/run_news_agent.py`. It launches your installed Claude Code CLI (`claude -p`) as a subprocess, configures only the Tavily and GNews MCP servers for that invocation, passes the same prompt and output schema as GitHub Actions, then runs the same validation and ranking processor. It does not edit your personal Claude Code MCP configuration, and it uses your existing Claude Code login (no `OPENAI_API_KEY` needed locally). The weekly GitHub Actions workflow still uses Codex with its own repository secrets.
 
-Prerequisites: Codex CLI, Node.js/npm (`npx`, used by Tavily MCP), and Python 3.11+ on `PATH`; an authenticated Codex CLI session (`codex login` if needed); and `TAVILY_API_KEY` plus `GNEWS_API_KEY` in the current process environment. Keep API keys out of the repository. On Windows PowerShell, after setting the two environment variables, run:
+Prerequisites: Claude Code CLI (`claude`), Node.js/npm (`npx`, used by Tavily MCP), and Python 3.11+ on `PATH`; a signed-in Claude Code session (run `claude` once and log in if needed); and `TAVILY_API_KEY` plus `GNEWS_API_KEY` in the environment or the untracked `.env`. Keep API keys out of the repository. Then run:
 
-```powershell
-python scripts/run_news_agent.py --dry-run
-python scripts/run_news_agent.py
+```bash
+python3 scripts/run_news_agent.py --dry-run
+python3 scripts/run_news_agent.py
 ```
 
-The dry run checks command construction without fetching news or writing ranking outputs. A real run writes the same three `data/news/` files as the weekly workflow. It does not commit or push them; review the briefing and source links first. The first run may need time to download the Tavily MCP package through `npx`. Both Codex invocations use a read-only sandbox and `approval_policy="never"` for unattended execution. They disable the Codex shell tool because news collection only needs the allowlisted Tavily and GNews search/read MCP tools. Those MCP tools use approval mode `approve`; these per-run settings do not change your personal Codex approval settings. Invalid or missing provider keys cause a run failure rather than an interactive approval request.
+The dry run checks command construction without fetching news or writing ranking outputs. A real run writes the same three `data/news/` files as the weekly workflow. It does not commit or push them; review the briefing and source links first. The first run may need time to download the Tavily MCP package through `npx`. The Claude run disables every built-in tool (`--tools ""`: no shell, file edits or web access), allows only the four Tavily and GNews search/read MCP tools, and uses `--permission-mode dontAsk`, so anything else is refused rather than prompted. Keys are passed to the MCP servers as `${TAVILY_API_KEY}` / `${GNEWS_API_KEY}` references, never written to a file or the command line. These per-run settings do not change your personal Claude Code settings. Invalid or missing provider keys cause a run failure rather than an interactive approval request.
 
-For a local dashboard with an update button, run `npm install` and `npm run dashboard`, then open `http://127.0.0.1:5173/#india-rankings`. The button runs this same local agent, while the original Stage 2 ranking stays in its own file. Local keys can be placed in an untracked `.env` file as `TAVILY_API_KEY=...` and `GNEWS_API_KEY=...`; existing environment variables take precedence. A logged-in Codex CLI or `OPENAI_API_KEY` is also required.
+For a local dashboard with an update button, run `npm install` and `npm run dashboard`, then open `http://127.0.0.1:5173/#india-rankings`. The button runs this same local agent, while the original Stage 2 ranking stays in its own file. Local keys can be placed in an untracked `.env` file as `TAVILY_API_KEY=...` and `GNEWS_API_KEY=...`; existing environment variables take precedence. A signed-in Claude Code CLI is also required.
 
 ## What a run does
 

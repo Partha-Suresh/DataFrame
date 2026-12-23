@@ -1,5 +1,6 @@
+import json
 import sys
-import tomllib
+import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
@@ -60,22 +61,31 @@ class NewsRankingsTests(unittest.TestCase):
         self.assertTrue(all(row["baseline_balanced_score"] == row["updated_balanced_score"] for row in rankings))
 
     def test_local_runner_passes_mcp_keys_by_environment_name(self):
-        command = local_runner.build_command("codex", "npx", Path("events.json"))
+        command = local_runner.build_command("claude", "npx")
         joined = " ".join(command)
-        self.assertIn("--ignore-user-config", command)
-        self.assertIn("--sandbox read-only", joined)
-        self.assertIn('approval_policy="never"', command)
-        self.assertIn("features.shell_tool=false", command)
-        self.assertEqual(joined.count('default_tools_approval_mode="approve"'), 2)
-        self.assertIn("TAVILY_API_KEY", joined)
-        self.assertIn("GNEWS_API_KEY", joined)
-        self.assertIn("https://mcp.gnews.io/", joined)
+        self.assertIn("--strict-mcp-config", command)
+        self.assertEqual(command[command.index("--tools") + 1], "")
+        self.assertEqual(command[command.index("--permission-mode") + 1], "dontAsk")
+        self.assertIn("--no-session-persistence", command)
+        allowed = command[command.index("--allowedTools") + 1:command.index("--permission-mode")]
+        self.assertEqual(sorted(allowed), sorted(local_runner.ALLOWED_TOOLS))
+        config = json.loads(command[command.index("--mcp-config") + 1])["mcpServers"]
+        self.assertEqual(config["tavily"]["env"], {"TAVILY_API_KEY": "${TAVILY_API_KEY}"})
+        self.assertEqual(config["gnews"]["url"], "https://mcp.gnews.io/")
+        self.assertEqual(config["gnews"]["headers"], {"X-Api-Key": "${GNEWS_API_KEY}"})
+        schema = json.loads(command[command.index("--json-schema") + 1])
+        self.assertEqual(schema["required"], ["retrieval_status", "events"])
         self.assertNotIn("NEWSAPI_KEY", joined)
-        header_override = next(value for value in command if value.startswith("mcp_servers.gnews.env_http_headers="))
-        parsed = tomllib.loads("headers = " + header_override.split("=", 1)[1])
-        self.assertEqual(parsed["headers"], {"X-Api-Key": "GNEWS_API_KEY"})
         self.assertNotIn("your_api_key_here", joined)
 
+    def test_local_runner_extracts_structured_output(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "events.json"
+            local_runner.write_structured_result(
+                json.dumps({"is_error": False, "structured_output": {"retrieval_status": "complete", "events": []}}), out)
+            self.assertEqual(json.loads(out.read_text()), {"retrieval_status": "complete", "events": []})
+            with self.assertRaises(RuntimeError):
+                local_runner.write_structured_result(json.dumps({"is_error": True, "result": "MCP failed"}), out)
 
 if __name__ == "__main__":
     unittest.main()
